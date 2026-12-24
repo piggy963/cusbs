@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# Use the project's user-local Ruby without changing the shell's system Ruby.
+set -euo pipefail
+
+project_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+action="${1:-serve}"
+if (( $# )); then shift; fi
+
+case "$action" in
+  help|-h|--help)
+    printf '%s\n' \
+      'Usage: ./bin/site [serve|build|check|bundle] [arguments...]' \
+      '  serve   Start the local site at http://127.0.0.1:4000 (default).' \
+      '  build   Create the production static site in _site/.' \
+      '  check   Build, verify the migration and check editable committee data.' \
+      '  bundle  Run Bundler using the same local Ruby and gem directory.'
+    exit 0
+    ;;
+  serve|build|check|bundle) ;;
+  *) printf 'Unknown command: %s. Run ./bin/site help.\n' "$action" >&2; exit 2 ;;
+esac
+
+ruby_version="$(tr -d '[:space:]' < "$project_root/.ruby-version")"
+runtime_root="${CUSBS_RUNTIME_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/cusbs}"
+ruby_bin="$runtime_root/ruby-$ruby_version/bin/ruby"
+ruby_api="${ruby_version%.*}.0"
+ruby_lib="$runtime_root/ruby-$ruby_version/lib/ruby/$ruby_api"
+# Select the relocated standard library before Ruby's compiled-in staging
+# paths, including for Ruby processes launched by Bundler or RubyGems.
+export RUBYLIB="$ruby_lib:$ruby_lib/x86_64-linux${RUBYLIB:+:$RUBYLIB}"
+export GEM_HOME="$runtime_root/gems-$ruby_version"
+export GEM_PATH="$GEM_HOME"
+export PATH="$runtime_root/ruby-$ruby_version/bin:$GEM_HOME/bin:$PATH"
+bundle_bin="$GEM_HOME/bin/bundle"
+
+if [[ ! -x "$ruby_bin" || ! -f "$bundle_bin" ]]; then
+  printf 'Local Ruby %s and gems were not found under %s.\nSee README.md for standard Ruby setup, or set CUSBS_RUNTIME_DIR to an existing local installation.\n' "$ruby_version" "$runtime_root" >&2
+  exit 1
+fi
+
+cd -- "$project_root"
+case "$action" in
+  serve)
+    exec "$ruby_bin" "$bundle_bin" exec jekyll serve --host 127.0.0.1 "$@"
+    ;;
+  build)
+    export JEKYLL_ENV=production
+    exec "$ruby_bin" "$bundle_bin" exec jekyll build "$@"
+    ;;
+  check)
+    export JEKYLL_ENV=production
+    "$ruby_bin" "$bundle_bin" exec jekyll build
+    "$ruby_bin" "$bundle_bin" exec "$ruby_bin" scripts/verify.rb "$@"
+    exec "$ruby_bin" "$bundle_bin" exec "$ruby_bin" scripts/check_committee.rb
+    ;;
+  bundle)
+    exec "$ruby_bin" "$bundle_bin" "$@"
+    ;;
+esac

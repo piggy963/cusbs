@@ -15,4 +15,4 @@ Our Society is unique in Cambridge for offering members a chance to gain hands-o
 
 In addition to our projects, we organize teaching workshops to introduce students to the laboratory and computational sides of synthetic biology. These workshops fill in gaps in the standard student curricula and have allowed several classes of members to graduate from not knowing what synthetic biology is all the way up to completing rigorous science either through our projects or as part of Cambridge’s academic research labs.
 
-Lastly to compliment our more hands-on activities, we also invite periodic speakers, connect members to other synthetic biology events happening in the area, and put together events such as data-exploration hackathons for our members.
+Lastly to complement our more hands-on activities, we also invite periodic speakers, connect members to other synthetic biology events happening in the area, and put together events such as data-exploration hackathons for our members.

@@ -99,7 +99,7 @@ html_files.each do |file|
   end
 end
 
-%w[archives docs scripts Gemfile Gemfile.lock README.md .git _posts _data _includes _layouts].each do |path|
+%w[archives bin docs scripts Gemfile Gemfile.lock README.md .git _posts _data _includes _layouts].each do |path|
   check.call(!File.exist?(File.join(site, path)), "Private/source path leaked into build: #{path}")
 end
 archived = inventory["pages"].select { |page| page["status"] == "archived" }.map { |page| "/#{page['source'].delete_suffix('index.html')}" }

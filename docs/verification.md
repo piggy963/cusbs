@@ -4,11 +4,11 @@ Verified on 24 December 2026 (Asia/Singapore).
 
 ## Preservation and static build
 
-The release toolchain is pinned to Ruby 3.4.13, Bundler 4.0.16 and Jekyll 4.4.1. Ruby was built in a temporary project-only toolchain; the system Ruby and original website were not replaced. The first compatibility build also passed under the preinstalled Ruby 3.2.3, before enforcing the supported release pin.
+The release toolchain is pinned to Ruby 3.4.13, Bundler 4.0.16 and Jekyll 4.4.1. The compiled Ruby and installed gems now live permanently under `~/.local/share/cusbs/`, selected by `bin/site`. The system Ruby and original website were not replaced. The first compatibility build also passed under the preinstalled Ruby 3.2.3, before enforcing the supported release pin.
 
 - All 122 local originals were captured from the live website with HTTP 200 responses. All corresponding files matched byte for byte.
 - Original before/after checksums match for all 122 files, with no added or removed files in the original site.
-- The migration verifier passes 1,351 assertions, covering text and text-block order, article headings, image counts and bytes, original snapshots, internal routes and fragments, archived-page exclusion, metadata, feed entries and SVG structure.
+- The migration verifier passes 1,352 assertions, covering text and text-block order, article headings, image counts and bytes, original snapshots, internal routes and fragments, archived-page and launcher exclusion, metadata, feed entries and SVG structure.
 - The production build generates 18 HTML pages, a feed, sitemap, robots file and locally hosted assets. Nine original technical reports remain public.
 - An additional build with committee data changed only in memory verifies that adding a name, photograph and alt text requires no template changes. The editable YAML remains untouched.
 
@@ -35,3 +35,9 @@ The audit confirms two external 404 destinations: the expired 2021 keynote regis
 The mailing list reaches SRCF authentication; login/subscription was not tested. HTTP 200 social pages establish that endpoints respond, not that an account is active. Twitter, some community-lab domains, Slack and several other destinations were blocked or inconclusive; no guessed replacements were introduced. The complete results and redirect chains are in `link-audit.json`.
 
 Production deployment, SRCF document-root configuration and a live rollback have not been performed. The repository includes manual instructions for those tasks.
+
+## Local serving setup
+
+The permanent runtime was tested with all temporary Ruby/gem/build directories renamed out of reach. `bin/site check --original /home/james/cusyn` built the site, passed 1,352 integrity checks and passed the populated-committee render check. The source site remained unchanged.
+
+`bin/site serve` starts Jekyll with auto-regeneration at `http://127.0.0.1:4000/`. HTTP checks passed for Home, About, Committee, the SVG hero, CSS and feed. Requests to `/archives/`, `/bin/site` and the old `/committee2024/` correctly returned 404. System Ruby remains 3.2.3; the launcher selects the user-local Ruby 3.4.13 and gem environment for this project.

@@ -2,7 +2,7 @@
 title: Projects
 permalink: "/projects/"
 source_path: projects/index.html
-historical: true
+historical: false
 ---
 
 Members of the Synthetic Biology Society are in the unique position to, while still students, work in a fully-equipped biological laboratory space with considerable control over the experiments they design and carry out. We generally start each year by teaching members the basic techniques and principles they need to know to get started in synthetic biology through hands-on workshops, then offer a chance to join on long-term projects in the lab. Depending on experience level, pairs or teams of a few members then can work together under the supervision of our committee. Some of the successes of our recent projects are described below.

@@ -19,6 +19,7 @@ plugins:
   - jekyll-sitemap
 exclude:
   - archives
+  - bin
   - docs
   - scripts
   - README.md

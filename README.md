@@ -6,6 +6,12 @@ The original website is untouched. Deployment is a separate, manual operation; t
 
 ## Develop and build
 
+### Local preview on this machine
+
+`build` creates production output. `check` builds and runs both verification scripts. `bundle` runs any Bundler command in the same local environment, such as `./bin/site bundle install` after changing the Gemfile. Run the launcher from this repository; it never builds or serves the original site. No runtime files depend on `/tmp/`, and the runtime and gems are outside Git and the public build. If you use a different data location, set `CUSBS_RUNTIME_DIR` to the directory containing `ruby-3.4.13` and `gems-3.4.13`.
+
+### Standard setup on another machine
+
 Use Ruby **3.4.13** (recorded in `.ruby-version`), Bundler **4.0.16** and the committed `Gemfile.lock`. A Ruby version manager such as rbenv can install and select the project version without replacing another project's Ruby.
 
 ```sh

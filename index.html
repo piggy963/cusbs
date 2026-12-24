@@ -25,7 +25,6 @@ body_class: home-page
 <section class="sponsors" aria-labelledby="sponsors-heading">
   <div class="container">
     <div class="sponsors-heading"><h2 id="sponsors-heading">{{ site.data.home.sponsors_heading }}</h2><span class="context-label">Historical record</span></div>
-    <p class="sponsor-context">Sponsor information is preserved from the previous website. Current sponsorship has not been verified.</p>
     <div class="sponsor-grid">{% for sponsor in site.data.home.sponsors %}<img src="{{ sponsor.image | relative_url }}" alt="{{ sponsor.name | escape }}" loading="lazy" decoding="async">{% endfor %}</div>
   </div>
 </section>

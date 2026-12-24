@@ -5,7 +5,6 @@ permalink: /blog/
 ---
 <section class="container page-shell" aria-labelledby="blog-heading">
   <header class="page-heading"><h1 id="blog-heading">Blog</h1></header>
-  <aside class="historical-note"><strong>Historical reports</strong><p>Project and workshop write-ups from the society’s past activities.</p></aside>
   {% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
   {% for year in years %}<section class="report-year" aria-labelledby="year-{{ year.name }}"><h2 id="year-{{ year.name }}">{{ year.name }}</h2><div class="report-grid">
     {% for post in year.items %}<article class="report-card">
