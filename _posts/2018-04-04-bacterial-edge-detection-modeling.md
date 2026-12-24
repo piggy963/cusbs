@@ -16,7 +16,7 @@ image: "/assets/images/reports/2018-4-4-bacterial-edge-detection-modeling/1.gif"
 As Lent term comes to a close, the members of the computational subteam of the Bioproject have been wrapping up the coding of the model edge detector system. After some struggles with constants and boundary conditions, we finally succeeded in producing a program that simulates the edge detection circuit!
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2018-4-4-bacterial-edge-detection-modeling/1.gif" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2018-4-4-bacterial-edge-detection-modeling/1.gif' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
 
 The edge detector works by instructing bacteria under darkness to produce AHL, a diffusible molecule that can turn on gene expression, and CI, a non-diffusable molecule that can turn off gene expression. β-galactosidase, the gene required to ‘ink’ the petri dish with an image, is placed under the control of both these molecules. Since bacteria in darkness produce both molecules, they are unable to produce β-galactosidase due to the effect of the CI. Bacteria exposed to light on the other hand, produce neither molecule and are unable to produce β-galactosidase due to the lack of AHL. On the boundary between darkness and light however, the AHL from light-exposed bacteria can diffuse a short distance into the lit region, effectively giving them AHL without CI. These bacteria can then produce the ink!

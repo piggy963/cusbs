@@ -17,8 +17,8 @@ image: "/assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transfo
 ---
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
 
 Today we continue where we left off at the end of last week’s workshop. After the appropriate primers were designed by our capable participants and the DNA fragments amplified by PCR, it was time to assemble the fragments in a Gibson assembly reaction! We combined all the components we made in one reaction tube and added the Gibson master mix to allow it to work its magic, creating our desired genetic construct in a plasmid.

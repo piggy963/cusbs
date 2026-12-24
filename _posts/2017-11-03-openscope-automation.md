@@ -13,15 +13,15 @@ image: "/assets/images/reports/2017-11-3-openscope-automation/progress1.jpg"
 ## Progress
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/progress1.jpg" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/progress2.jpg" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/progress3.jpg" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/progress1.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/progress2.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/progress3.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/progress4.jpg" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/progress5.jpg" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/progress6.jpg" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/progress4.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/progress5.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/progress6.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
 
 ## Goals
@@ -29,7 +29,7 @@ image: "/assets/images/reports/2017-11-3-openscope-automation/progress1.jpg"
 - This project centres around high-throughput screening of bacterial colonies and immature plants using a [microscope](https://2015.igem.org/Team:Cambridge-JIC/Project) mounted on a desktop CNC machine (a large x,y,z-translation system; see below)
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2017-11-3-openscope-automation/shapeoko.jpg" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2017-11-3-openscope-automation/shapeoko.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
 
 **Shapeoko desktop CNC machine**

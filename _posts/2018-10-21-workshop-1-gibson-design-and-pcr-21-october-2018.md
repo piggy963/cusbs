@@ -26,6 +26,6 @@ Today, we designed primers to assemble our light sensor plasmid, composed of the
 As with last week, we still have keen people coming!
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/reports/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>

@@ -5,8 +5,8 @@ source_path: about/index.html
 ---
 
 <figure class="image-gallery">
-<img src="/assets/images/society/benchling_workshop1b.png" alt="" loading="lazy" decoding="async">
-<img src="/assets/images/society/labphoto21.png" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/society/benchling_workshop1b.png' | relative_url }}" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/society/labphoto21.png' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
 
 Founded in 2015 by the [2015 Cambridge-JIC iGEM team](https://2015.igem.org/Team:Cambridge-JIC), the Synthetic Biology Society (SynBioSoc) brings together the student community of Cambridge to promote the burgeoning discipline of synthetic biology, which applies the principles of engineering to tackle key problems in biology, medicine, industry, and other applied fields.

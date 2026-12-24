@@ -1,0 +1,67 @@
+name: Build and deploy Jekyll to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    env:
+      JEKYLL_ENV: production
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+
+      # Reads .ruby-version and installs the Bundler version from Gemfile.lock.
+      - name: Set up Ruby and cached gems
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+
+      - name: Read GitHub Pages URL
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build and check the site
+        env:
+          PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          # JSON is valid YAML. Keep the deployment override outside the source tree.
+          ruby -rjson -e 'puts JSON.generate(url: ENV.fetch("PAGES_ORIGIN"), baseurl: ENV.fetch("PAGES_BASE_PATH"))' > "$RUNNER_TEMP/pages-config.yml"
+          bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/pages-config.yml" --trace
+          bundle exec ruby scripts/check_pages.rb --url "$PAGES_ORIGIN" --baseurl "$PAGES_BASE_PATH"
+
+      - name: Upload the generated site only
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site/
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

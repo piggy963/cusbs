@@ -2,7 +2,7 @@
 
 An independently buildable Jekyll rebuild of <https://cusbs.soc.srcf.net/>. It uses custom HTML/Liquid templates, Markdown content, YAML data and plain CSS. No JavaScript, Node, database or server application is required by the deployed site.
 
-The original website is untouched. Deployment is a separate, manual operation; this repository does not deploy automatically.
+The original website is untouched. The GitHub Actions workflow builds and deploys to GitHub Pages on pushes to `main` once Pages is enabled. SRCF deployment remains manual and separate.
 
 ## Develop and build
 
@@ -44,7 +44,7 @@ The deployable static site is `_site/`. Never publish the repository root: archi
 | Colours, spacing and responsive design | `assets/css/main.css` |
 | Editable biological hero | `assets/images/brand/hero-biology.svg` |
 
-See [the maintenance guide](docs/maintenance.md) for examples and [deployment instructions](docs/deployment.md) for the SRCF handoff.
+See [the maintenance guide](docs/maintenance.md) for examples, [GitHub Pages setup](docs/github-pages.md) for automated hosting and [deployment instructions](docs/deployment.md) for the SRCF handoff.
 
 ## Content preservation and archives
 

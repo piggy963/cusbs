@@ -23,5 +23,5 @@ A few of us stayed on for the optional restriction digest session. Here, we show
 We were able to see bands corresponding to 2,800 base pairs with the purified plasmids, but the resolution of the gel wasn’t high enough to resolve restriction digest products – this could be improved by increasing the voltage or the run time for the gel. Tune in next week for our final workshop, when we test our genetic circuit!
 
 <figure class="image-gallery">
-<img src="/assets/images/reports/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg" alt="" loading="lazy" decoding="async">
+<img src="{{ '/assets/images/reports/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg' | relative_url }}" alt="" loading="lazy" decoding="async">
 </figure>
