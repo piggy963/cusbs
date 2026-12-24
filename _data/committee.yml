@@ -1,0 +1,21 @@
+---
+- role: President
+  name: ''
+  photo: ''
+  alt: ''
+- role: Secretary
+  name: ''
+  photo: ''
+  alt: ''
+- role: Webmaster, Bioproject Manager
+  name: ''
+  photo: ''
+  alt: ''
+- role: Vice-President, Computational Workshop Manager
+  name: ''
+  photo: ''
+  alt: ''
+- role: Treasurer, Computational Workshop Manager
+  name: ''
+  photo: ''
+  alt: ''

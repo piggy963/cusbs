@@ -1,0 +1,1104 @@
+{
+  "captured_at": "2026-12-24T11:55:29.752813+00:00",
+  "base_url": "https://cusbs.soc.srcf.net/",
+  "files": [
+    {
+      "path": "about/index.html",
+      "url": "https://cusbs.soc.srcf.net/about/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/about/index.html",
+      "bytes": 9366,
+      "sha256": "f3f24610422e461f3c2b7850750618ef3eda64c57ad6128f063b22ea6188d220",
+      "matches_local": true
+    },
+    {
+      "path": "android-chrome-192x192.png",
+      "url": "https://cusbs.soc.srcf.net/android-chrome-192x192.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/android-chrome-192x192.png",
+      "bytes": 11067,
+      "sha256": "6a0a03b6e82b20ab257a7c3a427d90a13418180854216edc3f2a9be71e737f81",
+      "matches_local": true
+    },
+    {
+      "path": "android-chrome-256x256.png",
+      "url": "https://cusbs.soc.srcf.net/android-chrome-256x256.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/android-chrome-256x256.png",
+      "bytes": 16803,
+      "sha256": "979997f0282e578952064c564089627445c0fbbe44559685ad69393e759b4dd3",
+      "matches_local": true
+    },
+    {
+      "path": "apple-touch-icon.png",
+      "url": "https://cusbs.soc.srcf.net/apple-touch-icon.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/apple-touch-icon.png",
+      "bytes": 10068,
+      "sha256": "4bcc3206b5600198e7102a8f86bdc2c9436113ce586add67ec2886ba22741c79",
+      "matches_local": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "url": "https://cusbs.soc.srcf.net/assets/css/main.css",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/css/main.css",
+      "bytes": 65326,
+      "sha256": "811a9faf2b7a6bb59f85ea80d500cdf78a6607101c9ba57d6ba3074127a55e51",
+      "matches_local": true
+    },
+    {
+      "path": "assets/css/main.css.map",
+      "url": "https://cusbs.soc.srcf.net/assets/css/main.css.map",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/css/main.css.map",
+      "bytes": 132750,
+      "sha256": "5013b9c4f403c146f0f37e8a19b6b5c4494b6dfc8265be76892fc415bc93e0ad",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/about/benchling_workshop1b.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/about/benchling_workshop1b.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/about/benchling_workshop1b.png",
+      "bytes": 822872,
+      "sha256": "fbd3429c561839ddec9e63d0f368a96bec1bdbcb5575ed34fb0ec55816c0309d",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/about/labphoto21.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/about/labphoto21.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/about/labphoto21.png",
+      "bytes": 1264279,
+      "sha256": "18dc0c31a8a5695c6cfab566d169220dc4f694d3c6650b6ef2fc2cebc7c186f7",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/biomaker-logo.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/biomaker-logo.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/biomaker-logo.png",
+      "bytes": 78602,
+      "sha256": "441ee2bcfaee24623d9b492fe7c169c24bcd9d493eaec7d1d7f238a9174a5f4d",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/coffee.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/coffee.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/coffee.jpg",
+      "bytes": 340275,
+      "sha256": "67f975143a36c81f07d9f5846a0c69f8b2159f8949235b80219021f63b8ff49e",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/Cenyujia-Wang.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/Cenyujia-Wang.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/Cenyujia-Wang.png",
+      "bytes": 9722353,
+      "sha256": "68f85ecf5241b8142ffabb7b86217037ab9d205a8b89b17e85110f64c600380f",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "bytes": 9886464,
+      "sha256": "8fd4fabb119af65d19e2642a4fdc6bcf1719d9ea2fa5ad89a74eacd39448c2cb",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/Linhan-Lei.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/Linhan-Lei.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/Linhan-Lei.jpg",
+      "bytes": 99899,
+      "sha256": "436a2951da3f61667ff56a7d7860f437dddfd7fb9f0360de924cc4d07534337c",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/William-Cassie.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/William-Cassie.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/William-Cassie.png",
+      "bytes": 9561095,
+      "sha256": "f298d46396275954fc584c04be48a944f75d563caceb4ad45bd69c81581a468c",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/Zijiao-Wang.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/Zijiao-Wang.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/Zijiao-Wang.png",
+      "bytes": 8848777,
+      "sha256": "373a3c5e19422fb89282f9b895913a8c9d9a317aa710650ae7575150fbec407e",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/alex-baker.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/alex-baker.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/alex-baker.png",
+      "bytes": 278340,
+      "sha256": "fdc971338a6d54e36f3f444fac82ffea0d92e3f93e7dd442380ccad3b559bda3",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/anamay-shetty.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/anamay-shetty.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/anamay-shetty.png",
+      "bytes": 272463,
+      "sha256": "57b136bc10487d136916f93151bee5be86acb527eb74c83e1fbdabd4dda9a2d1",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/anthony-phung.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/anthony-phung.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/anthony-phung.png",
+      "bytes": 196424,
+      "sha256": "54194b968e8729ef2f54191f2966840200fee7380b5d44ea0a1e2a92670ceac5",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/camillo-moschner.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/camillo-moschner.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/camillo-moschner.png",
+      "bytes": 225799,
+      "sha256": "bcea0a12d88fdc39846c89da9367f17e77c52079ac85ac84ef4923c97c5fddf1",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/chi-ki.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/chi-ki.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/chi-ki.png",
+      "bytes": 2519,
+      "sha256": "5b9231f9075995e149686b2dbdad3f4fe8fe49f0d19b3382969197fdcec5dd16",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/chris-micklem.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/chris-micklem.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/chris-micklem.png",
+      "bytes": 349387,
+      "sha256": "e6a9c7053b7255e5c2cd4555e44b14cf3a221a2341444f1967395a98bbe4a8d2",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/david-buterez.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/david-buterez.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/david-buterez.png",
+      "bytes": 2431,
+      "sha256": "cf5b6e87c7c421fcbf1bc80e13fb0f805b2ec963e4dd7670d2e9892bec096252",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/emma-jones.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/emma-jones.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/emma-jones.png",
+      "bytes": 383827,
+      "sha256": "f43dffde816ded02a8461f86af76ff7d0f848bd57c94029f5e75889c6f22dd38",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/gabriel-ong.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/gabriel-ong.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/gabriel-ong.jpg",
+      "bytes": 372571,
+      "sha256": "a8aed1bf364ce348956eb6f4d6271c7ca96a50045edfb207eefc8f9e659309b7",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/georgeos-hardo.jpeg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/georgeos-hardo.jpeg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/georgeos-hardo.jpeg",
+      "bytes": 62202,
+      "sha256": "170572db17eb2d0e96d13b6ba66ae3f0eaac746647c7114b9e40e73c0c2db68a",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/georgeos-hardo.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/georgeos-hardo.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/georgeos-hardo.png",
+      "bytes": 286753,
+      "sha256": "350d5efa06d030bd406f9bce755a06aa3600b7116dec44d028eea6ecfacf8be2",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/jarrod-shilts.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/jarrod-shilts.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/jarrod-shilts.png",
+      "bytes": 339419,
+      "sha256": "320b32f144ad3cabdee15dcef991e11610cbe916b22fcc78426e78dd9c699ed4",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/kavi-shah.jpeg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/kavi-shah.jpeg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/kavi-shah.jpeg",
+      "bytes": 121272,
+      "sha256": "a0a947f42f0b0cea787865aa8aa68ec7534c2257cfb9ca56e6be8a4429041416",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/kavi-shah.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/kavi-shah.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/kavi-shah.png",
+      "bytes": 412879,
+      "sha256": "09719277f5bf547c687a7fb064d5959bd6be6eac4bb5dc469f9d994790856683",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/kelly-li.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/kelly-li.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/kelly-li.png",
+      "bytes": 79120,
+      "sha256": "2b1a95531bb10f30afe5178f53e0ec6add24ab1c9e54a50133c042b55184f91b",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/kizen-yamaguchi.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/kizen-yamaguchi.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/kizen-yamaguchi.png",
+      "bytes": 144321,
+      "sha256": "7f91fb0396ee8d99c77cd6d286f6d8a9f935ad98d3ef884c77f6904145bdaf05",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/committee/sharon-ho.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/committee/sharon-ho.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/committee/sharon-ho.png",
+      "bytes": 197994,
+      "sha256": "5f9667174d3d8bd9024eb9b66f127b14f0164bbcc4d2d065ce67a764b0b36ec5",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs-bacterium.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs-bacterium.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs-bacterium.png",
+      "bytes": 27930,
+      "sha256": "7ce93c5eac846e697cdc0aeb451978460d24d9024606114faf805caa938b855a",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs-header.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs-header.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs-header.png",
+      "bytes": 93140,
+      "sha256": "c60bc0b2e33a8b5de87f447c8e0f2be5118395b0326d0de0e5c78cc241162b40",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs-pfp-nobg.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs-pfp-nobg.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs-pfp-nobg.png",
+      "bytes": 20906,
+      "sha256": "f07c42f35eb8188bc6f21f90a4f18447b98bc612392480f6919145004f0d53e3",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs-pfp-wbg.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs-pfp-wbg.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs-pfp-wbg.png",
+      "bytes": 20660,
+      "sha256": "e8d713937d6937d08d16eb60bdcf356e3e128fa47b5fef4eae13c0c184b15a7b",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs-screen.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs-screen.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs-screen.png",
+      "bytes": 18349,
+      "sha256": "76957040307d22543a6eb65221582f2d64743266b90f49ff01dc3bf4d6ee711b",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs_logo_fixed.svg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs_logo_fixed.svg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs_logo_fixed.svg",
+      "bytes": 28990,
+      "sha256": "c4cb98e9ee216c0ad6c063252cd4c69fee363a916ec315a3e92cc18e222e6f33",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/cusbs_logo_fixed_wbg.svg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/cusbs_logo_fixed_wbg.svg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/cusbs_logo_fixed_wbg.svg",
+      "bytes": 29595,
+      "sha256": "ab26e86d7c8def64555a9753a5d741d4ff22844cc9716a4fda62df29414f99a7",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/deptengineering-logo.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/deptengineering-logo.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/deptengineering-logo.png",
+      "bytes": 182756,
+      "sha256": "6a6efe2db97f1f6c03e24d217e0033cddded7adc1808e3d15d738de7d82e3e05",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/feature1.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/feature1.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/feature1.png",
+      "bytes": 12547,
+      "sha256": "1a034296d69dccf3dda9543932b42fdb2dd70ad675e7360751d169a54a3b739a",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/feature2.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/feature2.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/feature2.png",
+      "bytes": 10565,
+      "sha256": "6410b47370f6f9576359c60f78b36edd96a6d3dbdd13b352c041b22b8db838f5",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/feature3.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/feature3.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/feature3.png",
+      "bytes": 16852,
+      "sha256": "ea154ee89557c34094537c260f45605e929c11ee87275a683d4db0eb5f3640b8",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/homemain.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/homemain.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/homemain.png",
+      "bytes": 3619540,
+      "sha256": "c758f7e6dc740f020604b55861cb328414fda26f5e5d4ebe376229c0d15dac0d",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/igem.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/igem.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/igem.png",
+      "bytes": 34727,
+      "sha256": "6c7f46d08ff1d1885de5b1a1c4161b2db1c200665a3c40357afd9165d5ee32da",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/new-header.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/new-header.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/new-header.jpg",
+      "bytes": 1746696,
+      "sha256": "c4717939dab967423e325e3cc51f301d793bd06b75fd74558208141e1493a4cf",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/new-header2.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/new-header2.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/new-header2.jpg",
+      "bytes": 1525962,
+      "sha256": "f187369514b8a55b3bf77a4f0b8a90359bdfed44677851ff18a58b626b36aa1c",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/oldheader.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/oldheader.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/oldheader.png",
+      "bytes": 1030188,
+      "sha256": "e741d18a474e71ab2e23511875113ddde5918fcb23469d96427f13136c2247c0",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/openplant-logo.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/openplant-logo.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/openplant-logo.png",
+      "bytes": 51650,
+      "sha256": "ec5f60bf509ca32b95e3ad53c006c10d59440eed367ab86a7d0eada6bb83c9c0",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "bytes": 61292,
+      "sha256": "07cb0b84015156a24f8120da2eae125cb54e832a1bb9f43a9864d1389c75c917",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "bytes": 12397,
+      "sha256": "ded811b27091fb8d87554bd419686342f29a6b8f375141b3c38a1bcae9f8edcd",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "bytes": 11524,
+      "sha256": "26bb875297dc62221fe22ee939f1a00e761510474ce3d9997616d0ee13816802",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "bytes": 57576,
+      "sha256": "794775c58e01f02e9a5fc2fcfd924b44c3c66cf987850c4a11d4c8566a240e82",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/progress1.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress1.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress1.jpg",
+      "bytes": 25661,
+      "sha256": "20e4d8a82c19e324cf6aeb4cb8779dd26fac8637f61631e7bc249505cf658d81",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/progress2.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress2.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress2.jpg",
+      "bytes": 10108,
+      "sha256": "641755dc35a526010705e3facfeb0bb9a6a93be895d9881eed29db8912043b4f",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/progress3.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress3.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress3.jpg",
+      "bytes": 9825,
+      "sha256": "8dc02933eb07a75973209bc5887a9007fd4a58784e5eaa1eef626a1772be5c1f",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/progress4.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress4.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress4.jpg",
+      "bytes": 9542,
+      "sha256": "ab9d6e215cffa328c861f897708390b110c0ca409316e86a917b43108703661c",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/progress5.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress5.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress5.jpg",
+      "bytes": 9769,
+      "sha256": "55ec94303b9ccb1d0e0a366b87fe6f4dbddeadc171a106fd9be90bf0387cb4fb",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/progress6.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress6.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/progress6.jpg",
+      "bytes": 9002,
+      "sha256": "d837e88eb009cb4e7ddea99e20b9aca9d24b77fcc5e53b77a5aaf689099132d0",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-3-openscope-automation/shapeoko.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/shapeoko.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-3-openscope-automation/shapeoko.jpg",
+      "bytes": 42226,
+      "sha256": "cba5fcd3be9815e8479b3772cdd9f60885d6dbfc6f45c27b63ed780ce20d4726",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "bytes": 58568,
+      "sha256": "8ae4c62d45bc1c8e28fa795e91d442687ddf2935a8997e2dcbe5867f6f148813",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "bytes": 34726,
+      "sha256": "06ef30c2f57991b0a2fe0d48d5a5b18173ad0368cfdaf249d81ffb528247877a",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "bytes": 29181,
+      "sha256": "83a7e2fb5477590bd817e38cf933b14ca2a8e8781b7b2f830e27c24af650d51c",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "bytes": 46832,
+      "sha256": "268f75e8c6387d1310f7f07da5baf71045e8b9a685b428ad651d6b6051cd23c1",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "bytes": 48929,
+      "sha256": "0d7a40db600373440723cfe90bdd88ba8a160753937a929763fc6ad0f9674016",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "bytes": 15744,
+      "sha256": "85852c9afcac562d833d0c896ba3f0e3f3fb5e2bf11d8e24ee91eb9d0707b822",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "bytes": 22898,
+      "sha256": "78e67e1148f914f46f41706ca9902083c4fd0dd887c4a5b755de38fa3fd4f0b9",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "bytes": 83376,
+      "sha256": "0133a9da21024f7dbefc23678041d8b2b8df4adb0585bf3c8cebcabcb353caaf",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "bytes": 27837,
+      "sha256": "8a9aa95ff32e23b18b39050ca2994764ccf07c375b0263d8a4a2d2b4cf53886e",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "bytes": 455463,
+      "sha256": "c58e4bd71c912dab7dd176c0377f43d1eae4551e0d0f1a6e38e43efea7619e47",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "bytes": 251730,
+      "sha256": "954c8783b9d3623c3631f2ac796c8e5e6f2cbcaa9e83a6ce5f604713da5fd902",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/profile.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/profile.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/profile.png",
+      "bytes": 2011,
+      "sha256": "39c4f0720c0b9f829e3dc8b644228be492ea900026f4057974840d54b149bb5d",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/projects/microbial-interaction-engineering.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/projects/microbial-interaction-engineering.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/projects/microbial-interaction-engineering.png",
+      "bytes": 314593,
+      "sha256": "9cdd44fd64c6a9331218cee195bb07e62c5dac024630ee373ae4b874807a7e94",
+      "matches_local": true
+    },
+    {
+      "path": "assets/images/synbiosoc-logo.png",
+      "url": "https://cusbs.soc.srcf.net/assets/images/synbiosoc-logo.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/images/synbiosoc-logo.png",
+      "bytes": 116118,
+      "sha256": "6e1abdfddf2df789e72267a914b39b28193e3f2fe90f9d9a8054c06c4bf5f04f",
+      "matches_local": true
+    },
+    {
+      "path": "assets/js/lunr/lunr-en.js",
+      "url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr-en.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr-en.js",
+      "bytes": 2493,
+      "sha256": "455dd8504356827ccf085274d4fd54ae29b0d906e993b3ecd28a8a9b290cd7f5",
+      "matches_local": true
+    },
+    {
+      "path": "assets/js/lunr/lunr-gr.js",
+      "url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr-gr.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr-gr.js",
+      "bytes": 15650,
+      "sha256": "0827c32307481e7848319577b210d01aa7dfe80e2317f358519971cd38f36167",
+      "matches_local": true
+    },
+    {
+      "path": "assets/js/lunr/lunr-store.js",
+      "url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr-store.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr-store.js",
+      "bytes": 6117,
+      "sha256": "70f0f00b86fd6992d3e0873c7e05331a83675d2cbda97776257d6dcaff5e92b6",
+      "matches_local": true
+    },
+    {
+      "path": "assets/js/lunr/lunr.js",
+      "url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr.js",
+      "bytes": 99804,
+      "sha256": "9431726f05c0eae2a6e54dc197709422869f25cad44f2430d2fb7ddae80cc717",
+      "matches_local": true
+    },
+    {
+      "path": "assets/js/lunr/lunr.min.js",
+      "url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr.min.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/js/lunr/lunr.min.js",
+      "bytes": 29510,
+      "sha256": "0c50d9002b85780a842afffb567bb54ede402dae7c6dc5997a018614d8044fc8",
+      "matches_local": true
+    },
+    {
+      "path": "assets/js/main.min.js",
+      "url": "https://cusbs.soc.srcf.net/assets/js/main.min.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/js/main.min.js",
+      "bytes": 122384,
+      "sha256": "d7d188f6c8f8c4df10ebfb10a1921ccb1d384817a0178373ce2ae9abd7e7bd66",
+      "matches_local": true
+    },
+    {
+      "path": "assets/term_card/termcard.png",
+      "url": "https://cusbs.soc.srcf.net/assets/term_card/termcard.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/assets/term_card/termcard.png",
+      "bytes": 327669,
+      "sha256": "4db43428749c9d14c1795a776872179c1504d183285089c3a7702683bb53b8e3",
+      "matches_local": true
+    },
+    {
+      "path": "bacterial-edge-detection-modeling/index.html",
+      "url": "https://cusbs.soc.srcf.net/bacterial-edge-detection-modeling/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/bacterial-edge-detection-modeling/index.html",
+      "bytes": 17133,
+      "sha256": "cd9035cbf547a923b0e7895af3c6da6dade265109cd978d0b8be74248b980885",
+      "matches_local": true
+    },
+    {
+      "path": "banner.js",
+      "url": "https://cusbs.soc.srcf.net/banner.js",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/banner.js",
+      "bytes": 634,
+      "sha256": "1acefb67e31a142b36489c416a252a4b7dd73e819ae56ad85e4186fa9f82b497",
+      "matches_local": true
+    },
+    {
+      "path": "blog/index.html",
+      "url": "https://cusbs.soc.srcf.net/blog/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/blog/index.html",
+      "bytes": 16544,
+      "sha256": "c432a4f0aff7ff0a8431f03b374584b2ef5e695975ade4c13fee5047e90d238c",
+      "matches_local": true
+    },
+    {
+      "path": "browserconfig.xml",
+      "url": "https://cusbs.soc.srcf.net/browserconfig.xml",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/browserconfig.xml",
+      "bytes": 246,
+      "sha256": "c348b0d6df3d900efef7ae4b4dfc8b62b1737b04d09d4584fef243211c266866",
+      "matches_local": true
+    },
+    {
+      "path": "committee2015/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2015/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2015/index.html",
+      "bytes": 11985,
+      "sha256": "d68069e8ec101a51f81ca0940724ec92773544fc7809a5981339ddc51d4e1d97",
+      "matches_local": true
+    },
+    {
+      "path": "committee2016/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2016/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2016/index.html",
+      "bytes": 11985,
+      "sha256": "7e49bd5a48f0309043a229c994c7fda899b0fae2d86d7dee00cc3cdee1c5c04e",
+      "matches_local": true
+    },
+    {
+      "path": "committee2017/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2017/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2017/index.html",
+      "bytes": 11985,
+      "sha256": "741bccde6630ac9ea76782ce1ed7c9db77dd898e271a2a4432c7d853873224ce",
+      "matches_local": true
+    },
+    {
+      "path": "committee2018/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2018/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2018/index.html",
+      "bytes": 11985,
+      "sha256": "3302b00bd094e94b13b6c8bf266080f2bcc44b14c8d586514141802328c0ebf8",
+      "matches_local": true
+    },
+    {
+      "path": "committee2019/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2019/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2019/index.html",
+      "bytes": 11985,
+      "sha256": "98b60936b807f6857c203536597e9df7a5fbf3a351f3a825ebc5135a7fd480af",
+      "matches_local": true
+    },
+    {
+      "path": "committee2020/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2020/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2020/index.html",
+      "bytes": 11915,
+      "sha256": "10b03087d6387123490d4925da28ad860fd0bafdf62d02ad7729a957ac057633",
+      "matches_local": true
+    },
+    {
+      "path": "committee2021/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2021/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2021/index.html",
+      "bytes": 13020,
+      "sha256": "0b0024e0d738d410726a6e38ae568a4fc63653c18078704146fd68ce7779220d",
+      "matches_local": true
+    },
+    {
+      "path": "committee2022/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2022/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2022/index.html",
+      "bytes": 11971,
+      "sha256": "4cf58370bb81c37e7d5ac3a1aefebfdc24c60f765bf82ba9e67b143a9117b0c0",
+      "matches_local": true
+    },
+    {
+      "path": "committee2023/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2023/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2023/index.html",
+      "bytes": 11460,
+      "sha256": "2747cc93188d656c417b09decdef05be8c0b36005613b1001c5bf63cac79c09c",
+      "matches_local": true
+    },
+    {
+      "path": "committee2024/index.html",
+      "url": "https://cusbs.soc.srcf.net/committee2024/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/committee2024/index.html",
+      "bytes": 14572,
+      "sha256": "088af54159e58eae80a0f29b1ed8cd4fcc21e30e8e3174505327a31df3f80bad",
+      "matches_local": true
+    },
+    {
+      "path": "favicon-16x16.png",
+      "url": "https://cusbs.soc.srcf.net/favicon-16x16.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/favicon-16x16.png",
+      "bytes": 1129,
+      "sha256": "9fec4aa177c69690378d5c5ac49d2865fe05cea906807fd8db3fc2991ac9d3fc",
+      "matches_local": true
+    },
+    {
+      "path": "favicon-32x32.png",
+      "url": "https://cusbs.soc.srcf.net/favicon-32x32.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/favicon-32x32.png",
+      "bytes": 1526,
+      "sha256": "0c10180b481e4dfd9086adf34207988a694ed6ec8b68926d1ce8682a6fbcff50",
+      "matches_local": true
+    },
+    {
+      "path": "favicon.ico",
+      "url": "https://cusbs.soc.srcf.net/favicon.ico",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/favicon.ico",
+      "bytes": 15086,
+      "sha256": "2f428b1fd94a58bd17bf5f5727c159598322f145e8c9829194751086ae433fd5",
+      "matches_local": true
+    },
+    {
+      "path": "feed.xml",
+      "url": "https://cusbs.soc.srcf.net/feed.xml",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/feed.xml",
+      "bytes": 36511,
+      "sha256": "cf40705356f437ec6b6220a54d37a1007800373adee5a67b41b00cf95ee6ebd1",
+      "matches_local": true
+    },
+    {
+      "path": "first-pcr-and-gel-at-biomakespace/index.html",
+      "url": "https://cusbs.soc.srcf.net/first-pcr-and-gel-at-biomakespace/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/first-pcr-and-gel-at-biomakespace/index.html",
+      "bytes": 19183,
+      "sha256": "283dde9bd63722ba03453b6568534edf8a957bb2843e09a02d1bd0030db20e82",
+      "matches_local": true
+    },
+    {
+      "path": "index.html",
+      "url": "https://cusbs.soc.srcf.net/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/index.html",
+      "bytes": 12401,
+      "sha256": "f37cf374dc5c3b397acdf94e2699cd16d26dc8b7c6b0ba437572613622291e19",
+      "matches_local": true
+    },
+    {
+      "path": "minimal-mistakes-jekyll.gemspec",
+      "url": "https://cusbs.soc.srcf.net/minimal-mistakes-jekyll.gemspec",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/minimal-mistakes-jekyll.gemspec",
+      "bytes": 1081,
+      "sha256": "caba0fe3558e459422a3c496fb4b3c5c65ae99db9fa988732f66a214304ff046",
+      "matches_local": true
+    },
+    {
+      "path": "molecular-biology-at-makespace/index.html",
+      "url": "https://cusbs.soc.srcf.net/molecular-biology-at-makespace/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/molecular-biology-at-makespace/index.html",
+      "bytes": 19247,
+      "sha256": "0832ecb97b98983452407e90017f42f32a584f6fcf8e5f04fbb742cc3868ee90",
+      "matches_local": true
+    },
+    {
+      "path": "mstile-150x150.png",
+      "url": "https://cusbs.soc.srcf.net/mstile-150x150.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/mstile-150x150.png",
+      "bytes": 7009,
+      "sha256": "e513a7da6140b3cf2d072ac8ecde01edb3900458948f34ed7d60f8f0588e4bcb",
+      "matches_local": true
+    },
+    {
+      "path": "openscope-automation/index.html",
+      "url": "https://cusbs.soc.srcf.net/openscope-automation/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/openscope-automation/index.html",
+      "bytes": 15921,
+      "sha256": "af78f0b464b5f3b8f191958a910fd38bc4cd9d7e9a24adce6d5e1be8204a6b5f",
+      "matches_local": true
+    },
+    {
+      "path": "openscope-field/index.html",
+      "url": "https://cusbs.soc.srcf.net/openscope-field/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/openscope-field/index.html",
+      "bytes": 16799,
+      "sha256": "b694e26a59b1d5889a68cdf02689b610990779437503ec3e6ee1cd0eda62d95d",
+      "matches_local": true
+    },
+    {
+      "path": "page2/index.html",
+      "url": "https://cusbs.soc.srcf.net/page2/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/page2/index.html",
+      "bytes": 12473,
+      "sha256": "fb8595d86f1938a5c67b777b5f885ba8d1299b58b7a2c7fefe16d74333d3ebce",
+      "matches_local": true
+    },
+    {
+      "path": "page3/index.html",
+      "url": "https://cusbs.soc.srcf.net/page3/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/page3/index.html",
+      "bytes": 12422,
+      "sha256": "0e2d984af194ab9ede4550c8b85cc0a13be5f93689461d154d0b04bf15ec7aae",
+      "matches_local": true
+    },
+    {
+      "path": "projects/index.html",
+      "url": "https://cusbs.soc.srcf.net/projects/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/projects/index.html",
+      "bytes": 9556,
+      "sha256": "70a07e005043ea2dee0e2b12aae042a7c7391f291a1e3d00465d3792cec2ad8f",
+      "matches_local": true
+    },
+    {
+      "path": "robots.txt",
+      "url": "https://cusbs.soc.srcf.net/robots.txt",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/robots.txt",
+      "bytes": 43,
+      "sha256": "6ef2b1c20eb40fa1cd7f92dc5da45e7caf573d3a02e272b8512377f71b19c0a5",
+      "matches_local": true
+    },
+    {
+      "path": "safari-pinned-tab.svg",
+      "url": "https://cusbs.soc.srcf.net/safari-pinned-tab.svg",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/safari-pinned-tab.svg",
+      "bytes": 12132,
+      "sha256": "1ebea40308b98cc279589c1059df4977e6448684042d57fe676462f67526387d",
+      "matches_local": true
+    },
+    {
+      "path": "screenshot-layouts.png",
+      "url": "https://cusbs.soc.srcf.net/screenshot-layouts.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/screenshot-layouts.png",
+      "bytes": 124853,
+      "sha256": "cd948be9c83d3a528bc9b55e86708d2f012749c4f09e9f34c6598b69d18a128a",
+      "matches_local": true
+    },
+    {
+      "path": "screenshot.png",
+      "url": "https://cusbs.soc.srcf.net/screenshot.png",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/screenshot.png",
+      "bytes": 210879,
+      "sha256": "057ca8db22a3f260e388c73cee04dc2e49a00f7f2ec32cde809a9de9f46ce6b7",
+      "matches_local": true
+    },
+    {
+      "path": "site.webmanifest",
+      "url": "https://cusbs.soc.srcf.net/site.webmanifest",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/site.webmanifest",
+      "bytes": 426,
+      "sha256": "6f0f2424553b90c57af3b114fb382d57c7dec7e10b49f8f81da63e6f23b6446f",
+      "matches_local": true
+    },
+    {
+      "path": "sitemap.xml",
+      "url": "https://cusbs.soc.srcf.net/sitemap.xml",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/sitemap.xml",
+      "bytes": 2538,
+      "sha256": "f114351d7974a6758b2855f371db657a2b3c0ff62a91c7c6914dbb64b15109ab",
+      "matches_local": true
+    },
+    {
+      "path": "staticman.yml",
+      "url": "https://cusbs.soc.srcf.net/staticman.yml",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/staticman.yml",
+      "bytes": 3768,
+      "sha256": "db323752a85ba80e07c03761d5a5455c5a542fa0d38e9e512fbd3b7ce2e9f33f",
+      "matches_local": true
+    },
+    {
+      "path": "talk-andrew-stout/index.html",
+      "url": "https://cusbs.soc.srcf.net/talk-andrew-stout/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/talk-andrew-stout/index.html",
+      "bytes": 15067,
+      "sha256": "384239d036aa6bec52e558094d682a15ccc0c9bcd43f898969e9b3db8526b897",
+      "matches_local": true
+    },
+    {
+      "path": "talk-matthew-bennett/index.html",
+      "url": "https://cusbs.soc.srcf.net/talk-matthew-bennett/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/talk-matthew-bennett/index.html",
+      "bytes": 15707,
+      "sha256": "70a56c157442d13a09757ac417656a386da775f966a1fbaf41ef5ed28698a009",
+      "matches_local": true
+    },
+    {
+      "path": "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "url": "https://cusbs.soc.srcf.net/workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "bytes": 17439,
+      "sha256": "3c9485f6ab997b7e403ddda11e38a422dde5e98209c74d3c102e17a94192eb55",
+      "matches_local": true
+    },
+    {
+      "path": "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "url": "https://cusbs.soc.srcf.net/workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "bytes": 16347,
+      "sha256": "18ae14adf930038a8ae9fa8c1ffda021a871450c00404f9037a5a2327cba87db",
+      "matches_local": true
+    },
+    {
+      "path": "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "url": "https://cusbs.soc.srcf.net/workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "bytes": 16166,
+      "sha256": "fa227213e85bfca9556ae0747ff710a7ff5dd7a9408944556375a360b70b89dc",
+      "matches_local": true
+    },
+    {
+      "path": "workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "url": "https://cusbs.soc.srcf.net/workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "status": 200,
+      "final_url": "https://cusbs.soc.srcf.net/workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "bytes": 18724,
+      "sha256": "23f619d5316808bab347c3908bf535a82701d3618f2214aa00f1ef537f7f36c8",
+      "matches_local": true
+    }
+  ]
+}

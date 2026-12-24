@@ -1,0 +1,15 @@
+{
+  "verified_on": "2026-12-24",
+  "timezone": "Asia/Singapore",
+  "ruby": "3.4.13",
+  "bundler": "4.0.16",
+  "jekyll": "4.4.1",
+  "migration_integrity_checks_passed": 1351,
+  "browser_checks_passed": 35,
+  "generated_html_pages": 18,
+  "public_technical_reports": 9,
+  "original_files_unchanged": 122,
+  "live_files_matching_originals": 122,
+  "committee_data_render_check": "passed",
+  "production_deployed": false
+}

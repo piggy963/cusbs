@@ -1,0 +1,536 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Workshop 4 - Testing the gene circuit (11 November) - Cambridge University Synthetic Biology Society</title>
+<meta name="description" content="In our final workshop, we arrive at the final stage of our bacterial photography project based on a study by Tabor et al (2009). Based on their protocol, we inoculated LB media containing ampicillin and streptomycin with E. coli cells of the DH5α strain that had been transformed with the pSR33.4r and the pEDL3 plasmid. The pSR33.4r was the plasmid concerned in the previous Gibson assembly workshops and contains the Cph8, Ho1, and PcyA constructs which are components of the light sensing mechanism. The other plasmid, pEDL3, contained a genetic circuit for edge detection.">
+
+
+  <meta name="author" content="Your Name">
+  
+  <meta property="article:author" content="Your Name">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Cambridge University Synthetic Biology Society">
+<meta property="og:title" content="Workshop 4 - Testing the gene circuit (11 November)">
+<meta property="og:url" content="http://localhost:4000/workshop-4-testing-the-gene-circuit-11-november/">
+
+
+  <meta property="og:description" content="In our final workshop, we arrive at the final stage of our bacterial photography project based on a study by Tabor et al (2009). Based on their protocol, we inoculated LB media containing ampicillin and streptomycin with E. coli cells of the DH5α strain that had been transformed with the pSR33.4r and the pEDL3 plasmid. The pSR33.4r was the plasmid concerned in the previous Gibson assembly workshops and contains the Cph8, Ho1, and PcyA constructs which are components of the light sensing mechanism. The other plasmid, pEDL3, contained a genetic circuit for edge detection.">
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2018-11-11T00:00:00+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="http://localhost:4000/workshop-4-testing-the-gene-circuit-11-november/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "Cambridge University Synthetic Biology Society",
+      "url": "http://localhost:4000/"
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+
+
+    <!-- start custom head snippets -->
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/cusbs_logo_fixed.svg" alt=" "></a>
+        
+        <a class="site-title" href="/">
+           
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/about/">About</a>
+            </li><li class="masthead__menu-item">
+              <a href="/committee2023/">Committee</a>
+            </li><li class="masthead__menu-item">
+              <a href="/blog/">Blog</a>
+            </li><li class="masthead__menu-item">
+              <a href="/projects/">Projects</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+<div id="main" role="main">
+  
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Workshop 4 - Testing the gene circuit (11 November)">
+    <meta itemprop="description" content="In our final workshop, we arrive at the final stage of our bacterial photography project based on a study by Tabor et al (2009). Based on their protocol, we inoculated LB media containing ampicillin and streptomycin with E. coli cells of the DH5α strain that had been transformed with the pSR33.4r and the pEDL3 plasmid. The pSR33.4r was the plasmid concerned in the previous Gibson assembly workshops and contains the Cph8, Ho1, and PcyA constructs which are components of the light sensing mechanism. The other plasmid, pEDL3, contained a genetic circuit for edge detection.">
+    <meta itemprop="datePublished" content="2018-11-11T00:00:00+00:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="http://localhost:4000/workshop-4-testing-the-gene-circuit-11-november/" class="u-url" itemprop="url">Workshop 4 - Testing the gene circuit (11 November)
+</a>
+          </h1>
+          
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <p>In our final workshop, we arrive at the final stage of our bacterial photography project based on a study by <a href="http://doi.org/10.1016/j.cell.2009.04.048">Tabor et al (2009)</a>. Based on their protocol, we inoculated LB media containing ampicillin and streptomycin with E. coli cells of the DH5α strain that had been transformed with the pSR33.4r and the pEDL3 plasmid. The pSR33.4r was the plasmid concerned in the previous Gibson assembly workshops and contains the Cph8, Ho1, and PcyA constructs which are components of the light sensing mechanism. The other plasmid, pEDL3, contained a genetic circuit for edge detection.</p>
+
+<p>On the day we made up agarose consisting of LB media – adding the salt ferric ammonium citrate and S-gal, a substrate used to select recombinant bacterial clones. We then added ampicillin and streptomycin to make sure that only the bacteria that have taken the our plasmids would grow – the two plasmids have genes conferring resistance to these antibiotics. Then we inoculated the agarose with our bacteria and took care to rapidly pour the agarose into plates before they solidify. Although the bacteria are inside the agarose gel, rather than growing as colonies above it, they could still survive as the agarose was not so dense that it prevented air to diffuse in the agarose. We left the plates under the light masks we designed for 24 hours under a red LED lamp. According to the study by Tabor et al, the bacteria is most sensitive to red light.</p>
+
+<p>However, using the DH5α strain of E. coli instead of the JW3367c strain as used by Tabor et al (2009) could result in the salt concentration in the media causing excess downstream signalling from the EnvZ/OmpR system used, as suggested by <a href="https://dx.doi.org/10.1016%2Fj.pbiomolbio.2015.04.005">Foo et al (2015)</a>. What this means is that it would be likely that we would see saturation, making the plates all black. Unfortunately, that was exactly what we saw.</p>
+
+<figure class="half">
+	<img src="../assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg" />
+	<img src="../assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg" />
+</figure>
+
+<p>Although it wasn’t quite the edge detection we hoped for, the colour change indicated that the double transformation worked, which is itself a significant achievement!</p>
+
+<figure>
+	<img src="../assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png" />
+</figure>
+
+<p>Bill Jia, our president, also went through the Python code he wrote with David Chong, adapting a computational model from the Tabor et al (2009) paper… which could be found <a href="https://github.com/bill-jia/cusbsedgedetectionmodelling/">here!</a> The script simulated the level of expression of β-galactoside and the signalling molecule AHL at various points in a circular plate placed under a custom light mask over a time course, based on differential equations. So this section of this week’s workshop looks at how computational models can be used to simulate biological processes.</p>
+
+<p>Once again, we thank everyone who has been with us all through this term’s workshops! Our next item on the agenda is planning for our long-term project next term.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#biological-project" class="page__taxonomy-item p-category" rel="tag">biological project</a><span class="sep">, </span>
+    
+      <a href="/tags/#workshop" class="page__taxonomy-item p-category" rel="tag">workshop</a>
+    
+    </span>
+  </p>
+
+
+
+
+        
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2018-11-11T00:00:00+00:00">November 11, 2018</time></p>
+
+      </footer>
+
+      <section class="page__share">
+  
+    <h4 class="page__share-title">Share on</h4>
+  
+
+  <a href="https://twitter.com/intent/tweet?text=Workshop+4+-+Testing+the+gene+circuit+%2811+November%29%20http%3A%2F%2Flocalhost%3A4000%2Fworkshop-4-testing-the-gene-circuit-11-november%2F" class="btn btn--twitter" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Twitter"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Flocalhost%3A4000%2Fworkshop-4-testing-the-gene-circuit-11-november%2F" class="btn btn--facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Flocalhost%3A4000%2Fworkshop-4-testing-the-gene-circuit-11-november%2F" class="btn btn--linkedin" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+</section>
+
+
+      
+  <nav class="pagination">
+    
+      <a href="/workshop-3-plasmid-miniprep-4-november-2018/" class="pagination--pager" title="Workshop 3 - Plasmid miniprep (4 November 2018)
+">Previous</a>
+    
+    
+      <a href="/talk-andrew-stout/" class="pagination--pager" title="Talk - A Talk on Genetic Engineering Opportunities For Cultured Meat
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    <div class="page__related">
+      <h2 class="page__related-title">You may also enjoy</h2>
+      <div class="grid__wrapper">
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/talk-matthew-bennett/" rel="permalink">Talk - Multicellular synthetic biology; Understanding the design principles of intercellular communication
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">It is a pleasure to announce that the CU SynBioSoc Michaelmas Keynote this year will be delivered, over Zoom, by Professor Matthew Bennett (Departments of Bi...</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/talk-andrew-stout/" rel="permalink">Talk - A Talk on Genetic Engineering Opportunities For Cultured Meat
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">Andrew Stout from the Kaplan Lab at Tufts University will be giving this term’s talk.
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/workshop-3-plasmid-miniprep-4-november-2018/" rel="permalink">Workshop 3 - Plasmid miniprep (4 November 2018)
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">This week we continue with extracting plasmids transformed into bacteria that have grown in a liquid culture, using a commercially available kit.
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/workshop-2-gibson-assembly-and-transformation-28-october-2018/" rel="permalink">Workshop 2 - Gibson assembly and transformation (28 October 2018)
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">
+	
+	
+
+</p>
+  </article>
+</div>
+
+        
+      </div>
+    </div>
+  
+  
+</div>
+    </div>
+
+    
+      <div class="search-content">
+        <div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        <div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Contact us:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="http://twitter.com/cu_synbiosoc" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+        
+      
+        
+          <li><a href="http://facebook.com/cusynbiosoc" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+        
+          <li><a href="mailto:CUSBS-Executive@srcf.net" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i> Email</a></li>
+        
+      
+        
+          <li><a href="https://github.com/cu-synbiosoc/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.instagram.com/cusynbiosoc/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        
+      
+        
+          <li><a href="https://bit.ly/30b5rFd" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-slack" aria-hidden="true"></i> Slack</a></li>
+        
+      
+        
+          <li><a href="https://www.linkedin.com/company/cusbs/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+        
+      
+    
+
+    
+  </ul>
+</div>
+
+<div class="page__footer-copyright">&copy; 2023 Cambridge University Synthetic Biology Society. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+  </body>
+</html>

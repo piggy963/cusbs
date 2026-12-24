@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" fill="none" aria-hidden="true" focusable="false">
+  <!-- Editable palette: navy #15384B, blue #729CB8, green #92B644, pale blue #EAF2F5. -->
+  <style>@media (max-width:380px){#molecule,.dish-secondary{display:none}}</style>
+  <defs><radialGradient id="dish-fill" cx=".4" cy=".35" r=".75"><stop stop-color="#EAF2F5" stop-opacity=".85"/><stop offset="1" stop-color="#EAF2F5" stop-opacity=".12"/></radialGradient></defs>
+  <g id="dish" transform="rotate(-14 310 246)">
+    <ellipse cx="310" cy="246" rx="216" ry="186" fill="url(#dish-fill)" stroke="#729CB8" stroke-opacity=".22" stroke-width="2"/>
+    <ellipse class="dish-secondary" cx="310" cy="246" rx="203" ry="173" stroke="#729CB8" stroke-opacity=".18" stroke-width="2"/>
+    <path d="M146 153A203 173 0 0 1 259 78" stroke="#729CB8" stroke-opacity=".45" stroke-width="4" stroke-linecap="round"/>
+    <path class="dish-secondary" d="M409 397A203 173 0 0 0 483 331" stroke="#92B644" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="dna" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="6">
+      <path d="M263 102H357" stroke="#92B644"/><path d="M247 123H373" stroke="#729CB8"/><path d="M263 144H357" stroke="#92B644"/>
+      <path d="M263 184H357" stroke="#729CB8"/><path d="M247 205H373" stroke="#92B644"/><path d="M263 226H357" stroke="#729CB8"/>
+      <path d="M263 267H357" stroke="#92B644"/><path d="M247 288H373" stroke="#729CB8"/><path d="M263 309H357" stroke="#92B644"/>
+      <path d="M263 350H357" stroke="#729CB8"/><path d="M247 371H373" stroke="#92B644"/><path d="M263 392H357" stroke="#729CB8"/>
+    </g>
+    <path d="M310 82C226 108 226 137 310 164C394 191 394 220 310 247C226 274 226 303 310 330C394 357 394 386 310 413" stroke="#15384B" stroke-width="9"/>
+    <path d="M310 82C394 108 394 137 310 164C226 191 226 220 310 247C394 274 394 303 310 330C226 357 226 386 310 413" stroke="#729CB8" stroke-width="9"/>
+  </g>
+  <g id="molecule" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#729CB8" stroke-width="4"><path d="M445 338L488 318L529 346L518 391L471 401Z"/><path d="M529 346L563 326M518 391L551 415"/></g>
+    <g fill="#EAF2F5" stroke-width="4"><circle cx="445" cy="338" r="10" stroke="#729CB8"/><circle cx="488" cy="318" r="12" stroke="#15384B"/><circle cx="529" cy="346" r="10" stroke="#729CB8"/><circle cx="518" cy="391" r="12" stroke="#92B644"/><circle cx="471" cy="401" r="9" stroke="#729CB8"/><circle cx="563" cy="326" r="7" stroke="#92B644"/><circle cx="551" cy="415" r="7" stroke="#729CB8"/></g>
+  </g>
+</svg>

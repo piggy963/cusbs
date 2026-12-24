@@ -1,0 +1,15 @@
+<footer id="footer" class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-identity">
+      <p class="footer-title">{{ site.title }}</p>
+      <p>{{ site.description }}</p>
+    </div>
+    <div class="footer-contact">
+      <p class="footer-title">Contact us:</p>
+      <ul class="social-links">
+        {% for item in site.data.social %}<li><a href="{{ item.url | escape }}"{% unless item.url contains 'mailto:' %} rel="noopener noreferrer"{% endunless %}>{{ item.label | escape }}</a></li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© {{ site.time | date: '%Y' }} {{ site.title }}.</span><a href="https://jekyllrb.com/">Powered by Jekyll</a></div>
+</footer>

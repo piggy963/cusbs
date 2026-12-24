@@ -1,0 +1,10 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} — home">
+      <img src="{{ site.data.home.logo | relative_url }}" width="160" height="77" alt="Cambridge University Synthetic Biology Society">
+    </a>
+    <nav id="site-nav" aria-label="Primary navigation">
+      {% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>

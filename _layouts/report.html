@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="container page-shell report-shell">
+  <header class="page-heading">
+    <a class="section-link" href="{{ '/blog/' | relative_url }}">Blog</a>
+    <p class="dateline"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></p>
+    <h1>{{ page.title | escape }}</h1>
+  </header>
+  {% if page.historical %}<aside class="historical-note" aria-label="Historical context"><strong>Historical report</strong><p>This is a record of past society activity, originally published in {{ page.date | date: '%Y' }}.</p></aside>{% endif %}
+  <article class="prose source-content">{{ content }}</article>
+  {% if page.tags.size > 0 %}<nav class="tag-list" aria-label="Report tags"><span>Tags:</span>{% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}</nav>{% endif %}
+  <nav class="report-pagination" aria-label="More reports">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>Previous</span>{{ page.previous.title | escape }}</a>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title | escape }}</a>{% endif %}
+  </nav>
+</div>

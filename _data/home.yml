@@ -1,0 +1,32 @@
+---
+title: Cambridge University Synthetic Biology Society
+tagline: Connecting students to engineer biology
+introduction: The Synthetic Biology Society merges engineering and biology with hands-on
+  projects and workshops in our laboratory space spanning molecular biology, hardware
+  construction, and scientific programming.
+mailing_list:
+  label: Subscribe to our mailing list
+  url: https://lists.srcf.net/mailman/listinfo/cusbs-interest
+features:
+- title: Inspire
+  text: Invite current experts working in all areas of SynBio research to talk to
+    students and engage in discussion
+  image: "/assets/images/brand/cusbs-bacterium.png"
+- title: Build
+  text: Organize, fund, and facilitate student-led projects for members to get hands-on
+    scientific experience outside their degree
+  image: "/assets/images/brand/igem.png"
+- title: Connect
+  text: Provide members with a link to the network of SynBio initiatives in Cambridge,
+    and promote and publicise SynBio-related events and opportunities
+  image: "/assets/images/brand/cusbs-screen.png"
+sponsors_heading: Our sponsors
+sponsors:
+- name: Biomaker
+  image: "/assets/images/sponsors/biomaker-logo.png"
+- name: University of Cambridge Department of Engineering
+  image: "/assets/images/sponsors/deptengineering-logo.png"
+- name: OpenPlant
+  image: "/assets/images/sponsors/openplant-logo.png"
+workshop_image: "/assets/images/society/workshop.jpg"
+logo: "/assets/images/brand/cusbs-logo.svg"

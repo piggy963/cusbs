@@ -1,0 +1,31 @@
+---
+layout: default
+body_class: home-page
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-title">{{ site.data.home.title }}</h1>
+      <p class="hero-tagline">{{ site.data.home.tagline }}</p>
+      <a class="button" href="{{ site.data.home.mailing_list.url }}">{{ site.data.home.mailing_list.label }}</a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><img src="{{ '/assets/images/brand/hero-biology.svg' | relative_url }}" width="640" height="480" alt="" fetchpriority="high"></div>
+  </div>
+</section>
+<section class="container introduction" aria-label="About the society">
+  <p class="intro-text source-home-introduction">{{ site.data.home.introduction }}</p>
+  <div class="mission-grid">
+    {% for feature in site.data.home.features %}<div class="mission-item">
+      <img src="{{ feature.image | relative_url }}" alt="" width="88" height="88" loading="lazy">
+      <h2>{{ feature.title }}</h2><p>{{ feature.text }}</p>
+    </div>{% endfor %}
+  </div>
+  <figure class="society-photo"><img src="{{ site.data.home.workshop_image | relative_url }}" alt="Students attending a society workshop" width="4032" height="2252" loading="lazy" decoding="async"></figure>
+</section>
+<section class="sponsors" aria-labelledby="sponsors-heading">
+  <div class="container">
+    <div class="sponsors-heading"><h2 id="sponsors-heading">{{ site.data.home.sponsors_heading }}</h2><span class="context-label">Historical record</span></div>
+    <p class="sponsor-context">Sponsor information is preserved from the previous website. Current sponsorship has not been verified.</p>
+    <div class="sponsor-grid">{% for sponsor in site.data.home.sponsors %}<img src="{{ sponsor.image | relative_url }}" alt="{{ sponsor.name | escape }}" loading="lazy" decoding="async">{% endfor %}</div>
+  </div>
+</section>

@@ -1,0 +1,14 @@
+---
+layout: default
+title: Committee
+permalink: /committee/
+---
+<section class="container page-shell" aria-labelledby="committee-heading">
+  <header class="page-heading"><h1 id="committee-heading">Committee</h1></header>
+  <div class="committee-grid">
+    {% for member in site.data.committee %}<article class="committee-card">
+      {% if member.photo and member.photo != '' %}<img class="committee-photo" src="{{ member.photo | relative_url }}" alt="{{ member.alt | default: member.name | escape }}" width="400" height="400" loading="lazy">{% else %}<div class="committee-placeholder" aria-hidden="true"><svg viewBox="0 0 100 100" fill="none"><circle cx="50" cy="35" r="14"/><path d="M23 82v-6c0-15 12-25 27-25s27 10 27 25v6"/></svg></div>{% endif %}
+      <div class="committee-details">{% if member.name and member.name != '' %}<h2>{{ member.name | escape }}</h2><p>{{ member.role | escape }}</p>{% else %}<h2 class="vacant-role">{{ member.role | escape }}</h2>{% endif %}</div>
+    </article>{% endfor %}
+  </div>
+</section>

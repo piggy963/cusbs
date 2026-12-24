@@ -1,0 +1,1155 @@
+{
+  "checked_at": "2026-12-24T12:07:41Z",
+  "links": [
+    {
+      "url": "http://2015.igem.org/Team:Cambridge-JIC/Project",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "projects/index.html"
+      ],
+      "public_pages": [
+        "projects/index.html"
+      ],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://2015.igem.org/Team:Cambridge-JIC/Project",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://2015.igem.org/Team:Cambridge-JIC/Project"
+        }
+      ]
+    },
+    {
+      "url": "http://doi.org/10.1016/j.cell.2009.04.048",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "blog/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867409005091",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://doi.org/10.1016/j.cell.2009.04.048"
+        },
+        {
+          "status": 302,
+          "url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867409005091"
+        }
+      ]
+    },
+    {
+      "url": "http://facebook.com/cusynbiosoc",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.facebook.com/cusynbiosoc",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://facebook.com/cusynbiosoc"
+        },
+        {
+          "status": 301,
+          "url": "https://www.facebook.com/cusynbiosoc"
+        }
+      ]
+    },
+    {
+      "url": "http://localhost:4000/about/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/bacterial-edge-detection-modeling/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "bacterial-edge-detection-modeling/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2015/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2015/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2016/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2016/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2017/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2017/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2018/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2018/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2019/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2019/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2020/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2020/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2021/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2021/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2022/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2022/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2023/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2023/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/committee2024/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "committee2024/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/first-pcr-and-gel-at-biomakespace/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/molecular-biology-at-makespace/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/openscope-automation/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "openscope-automation/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/openscope-field/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "openscope-field/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/projects/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "projects/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/talk-andrew-stout/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-andrew-stout/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/talk-matthew-bennett/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-matthew-bennett/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/workshop-1-gibson-design-and-pcr-21-october-2018/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/workshop-2-gibson-assembly-and-transformation-28-october-2018/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/workshop-3-plasmid-miniprep-4-november-2018/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://localhost:4000/workshop-4-testing-the-gene-circuit-11-november/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [],
+      "status": "invalid_internal_url",
+      "error": "Legacy build linked to localhost:4000; rebuilt internal URLs are corrected."
+    },
+    {
+      "url": "http://twitter.com/cu_synbiosoc",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "unverified",
+      "http_status": 520,
+      "final_url": "http://twitter.com/cu_synbiosoc",
+      "redirects": []
+    },
+    {
+      "url": "http://www.waterscope.org/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "openscope-field/index.html"
+      ],
+      "public_pages": [
+        "openscope-field/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://waterscope.org/",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://www.waterscope.org/"
+        },
+        {
+          "status": 301,
+          "url": "https://waterscope.org/"
+        }
+      ]
+    },
+    {
+      "url": "https://2015.igem.org/Team:Cambridge-JIC",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html"
+      ],
+      "public_pages": [
+        "about/index.html"
+      ],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://2015.igem.org/Team:Cambridge-JIC",
+      "redirects": []
+    },
+    {
+      "url": "https://2015.igem.org/Team:Cambridge-JIC/Project",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "openscope-automation/index.html",
+        "openscope-field/index.html"
+      ],
+      "public_pages": [
+        "openscope-automation/index.html",
+        "openscope-field/index.html"
+      ],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://2015.igem.org/Team:Cambridge-JIC/Project",
+      "redirects": []
+    },
+    {
+      "url": "https://biomake.space/home",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "public_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "status": "unverified",
+      "error": "SocketError: Failed to open TCP connection to biomake.space:443 (getaddrinfo: No address associated with hostname)",
+      "redirects": []
+    },
+    {
+      "url": "https://bit.ly/30b5rFd",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://cusbs.slack.com/join/shared_invite/zt-wokoxyqf-apDEs3_WrEJkvzSFxw13QA",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://join.slack.com/t/cusbs/shared_invite/zt-wokoxyqf-apDEs3_WrEJkvzSFxw13QA"
+        },
+        {
+          "status": 302,
+          "url": "https://cusbs.slack.com/join/shared_invite/zt-wokoxyqf-apDEs3_WrEJkvzSFxw13QA"
+        }
+      ]
+    },
+    {
+      "url": "https://bit.ly/CUSBS_M21_key",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-matthew-bennett/index.html"
+      ],
+      "public_pages": [],
+      "status": "dead",
+      "http_status": 404,
+      "final_url": "https://zoom.us/meeting/register/tJUlceGgrj8qH9b4Ybo20Kev-Ut_esnTe5Zh",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://zoom.us/meeting/register/tJUlceGgrj8qH9b4Ybo20Kev-Ut_esnTe5Zh"
+        }
+      ]
+    },
+    {
+      "url": "https://bit.ly/cusynbiosoc_slack",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "assets/term_card/termcard.png (printed URL; transcription)"
+      ],
+      "public_pages": [],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://cusbs.slack.com/join/shared_invite/zt-wokoxyqf-apDEs3_WrEJkvzSFxw13QA#/shared-invite/email",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://cusbs.slack.com/join/shared_invite/zt-wokoxyqf-apDEs3_WrEJkvzSFxw13QA#/shared-invite/email"
+        }
+      ]
+    },
+    {
+      "url": "https://cusbs.soc.srcf.net/tags/#biological-project",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "bacterial-edge-detection-modeling/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "molecular-biology-at-makespace/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "bacterial-edge-detection-modeling/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "molecular-biology-at-makespace/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "fixed_in_rebuild",
+      "http_status": 404,
+      "final_url": "https://cusbs.soc.srcf.net/tags/#biological-project",
+      "redirects": [],
+      "legacy_status": "dead"
+    },
+    {
+      "url": "https://cusbs.soc.srcf.net/tags/#event",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html"
+      ],
+      "public_pages": [],
+      "status": "archived_missing_route",
+      "http_status": 404,
+      "final_url": "https://cusbs.soc.srcf.net/tags/#event",
+      "redirects": [],
+      "legacy_status": "dead"
+    },
+    {
+      "url": "https://cusbs.soc.srcf.net/tags/#hardware-project",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "openscope-automation/index.html",
+        "openscope-field/index.html"
+      ],
+      "public_pages": [
+        "openscope-automation/index.html",
+        "openscope-field/index.html"
+      ],
+      "status": "fixed_in_rebuild",
+      "http_status": 404,
+      "final_url": "https://cusbs.soc.srcf.net/tags/#hardware-project",
+      "redirects": [],
+      "legacy_status": "dead"
+    },
+    {
+      "url": "https://cusbs.soc.srcf.net/tags/#talk",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html"
+      ],
+      "public_pages": [],
+      "status": "archived_missing_route",
+      "http_status": 404,
+      "final_url": "https://cusbs.soc.srcf.net/tags/#talk",
+      "redirects": [],
+      "legacy_status": "dead"
+    },
+    {
+      "url": "https://cusbs.soc.srcf.net/tags/#workshop",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "fixed_in_rebuild",
+      "http_status": 404,
+      "final_url": "https://cusbs.soc.srcf.net/tags/#workshop",
+      "redirects": [],
+      "legacy_status": "dead"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cell.2009.04.048",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "bacterial-edge-detection-modeling/index.html"
+      ],
+      "public_pages": [
+        "bacterial-edge-detection-modeling/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867409005091",
+      "redirects": [
+        {
+          "status": 302,
+          "url": "https://linkinghub.elsevier.com/retrieve/pii/S0092867409005091"
+        }
+      ]
+    },
+    {
+      "url": "https://dx.doi.org/10.1016%2Fj.pbiomolbio.2015.04.005",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0079610715000607",
+      "redirects": [
+        {
+          "status": 302,
+          "url": "https://linkinghub.elsevier.com/retrieve/pii/S0079610715000607"
+        }
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Beta-galactosidase",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "public_pages": [
+        "blog/index.html",
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Beta-galactosidase",
+      "redirects": []
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "public_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://en.wikipedia.org/wiki/Polymerase_chain_reaction",
+      "redirects": []
+    },
+    {
+      "url": "https://github.com/barrinalo/cusbsedgedetectionmodelling",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "bacterial-edge-detection-modeling/index.html"
+      ],
+      "public_pages": [
+        "bacterial-edge-detection-modeling/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/barrinalo/cusbsedgedetectionmodelling",
+      "redirects": []
+    },
+    {
+      "url": "https://github.com/bill-jia/cusbsedgedetectionmodelling/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/cu-synbiosoc/cusbsedgedetectionmodelling",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://github.com/cu-synbiosoc/cusbsedgedetectionmodelling"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/cu-synbiosoc/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://github.com/cu-synbiosoc/",
+      "redirects": []
+    },
+    {
+      "url": "https://jekyllrb.com",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://jekyllrb.com",
+      "redirects": []
+    },
+    {
+      "url": "https://jekyllrb.com/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://jekyllrb.com/",
+      "redirects": []
+    },
+    {
+      "url": "https://linktr.ee/cusynbiosoc",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "assets/term_card/termcard.png (printed URL; transcription)"
+      ],
+      "public_pages": [],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://linktr.ee/cusynbiosoc",
+      "redirects": []
+    },
+    {
+      "url": "https://lists.srcf.net/mailman/listinfo/cusbs-interest",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "index.html",
+        "page2/index.html",
+        "page3/index.html"
+      ],
+      "public_pages": [
+        "index.html"
+      ],
+      "status": "login_required",
+      "http_status": 200,
+      "final_url": "https://auth.srcf.net/wls/authenticate?ver=3&url=https%3a%2f%2flists.srcf.net%2fmailman%2flistinfo%2fcusbs-interest&date=20261224T120742Z&desc=SRCF%20mailing%20lists",
+      "redirects": [
+        {
+          "status": 302,
+          "url": "https://auth.srcf.net/wls/authenticate?ver=3&url=https%3a%2f%2flists.srcf.net%2fmailman%2flistinfo%2fcusbs-interest&date=20261224T120742Z&desc=SRCF%20mailing%20lists"
+        }
+      ]
+    },
+    {
+      "url": "https://mademistakes.com/work/minimal-mistakes-jekyll-theme/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://mademistakes.com/work/jekyll-themes/minimal-mistakes/",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://mademistakes.com/work/jekyll-themes/minimal-mistakes/"
+        }
+      ]
+    },
+    {
+      "url": "https://parts.igem.org/Help:An_Introduction_to_BioBricks",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "public_pages": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://parts.igem.org/Help:An_Introduction_to_BioBricks",
+      "redirects": []
+    },
+    {
+      "url": "https://talks.cam.ac.uk/talk/index/157276",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-andrew-stout/index.html"
+      ],
+      "public_pages": [],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://talks.cam.ac.uk/talk/index/157276/",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://talks.cam.ac.uk/talk/index/157276/"
+        }
+      ]
+    },
+    {
+      "url": "https://talks.cam.ac.uk/talk/index/166924",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "talk-matthew-bennett/index.html"
+      ],
+      "public_pages": [],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://talks.cam.ac.uk/talk/index/166924/",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://talks.cam.ac.uk/talk/index/166924/"
+        }
+      ]
+    },
+    {
+      "url": "https://www.hackster.io/168966/a-toolkit-for-engineering-microbial-interactions-6ba12a",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "projects/index.html"
+      ],
+      "public_pages": [
+        "projects/index.html"
+      ],
+      "status": "blocked",
+      "http_status": 403,
+      "final_url": "https://www.hackster.io/168966/a-toolkit-for-engineering-microbial-interactions-6ba12a",
+      "redirects": []
+    },
+    {
+      "url": "https://www.instagram.com/cusynbiosoc/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.instagram.com/cusynbiosoc/",
+      "redirects": []
+    },
+    {
+      "url": "https://www.linkedin.com/company/cusbs/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee2015/index.html",
+        "committee2016/index.html",
+        "committee2017/index.html",
+        "committee2018/index.html",
+        "committee2019/index.html",
+        "committee2020/index.html",
+        "committee2021/index.html",
+        "committee2022/index.html",
+        "committee2023/index.html",
+        "committee2024/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "page2/index.html",
+        "page3/index.html",
+        "projects/index.html",
+        "talk-andrew-stout/index.html",
+        "talk-matthew-bennett/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "public_pages": [
+        "404.html",
+        "about/index.html",
+        "bacterial-edge-detection-modeling/index.html",
+        "blog/index.html",
+        "committee/index.html",
+        "first-pcr-and-gel-at-biomakespace/index.html",
+        "index.html",
+        "molecular-biology-at-makespace/index.html",
+        "openscope-automation/index.html",
+        "openscope-field/index.html",
+        "projects/index.html",
+        "tags/index.html",
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ],
+      "status": "reachable",
+      "http_status": 200,
+      "final_url": "https://www.linkedin.com/company/cusbs/",
+      "redirects": []
+    },
+    {
+      "url": "https://www.open-diagnostics.org/",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "public_pages": [
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "status": "unverified",
+      "error": "SocketError: Failed to open TCP connection to www.open-diagnostics.org:443 (getaddrinfo: Name or service not known)",
+      "redirects": []
+    },
+    {
+      "url": "https://www.synbio.cam.ac.uk/initiatives/Open_Technology_Week",
+      "checked_at": "2026-12-24T12:07:41Z",
+      "legacy_pages": [
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "public_pages": [
+        "blog/index.html",
+        "molecular-biology-at-makespace/index.html"
+      ],
+      "status": "dead",
+      "http_status": 404,
+      "final_url": "https://www.engbio.cam.ac.uk/initiatives/Open_Technology_Week",
+      "redirects": [
+        {
+          "status": 301,
+          "url": "https://www.engbio.cam.ac.uk/initiatives/Open_Technology_Week"
+        }
+      ]
+    }
+  ]
+}

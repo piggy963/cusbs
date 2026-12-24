@@ -1,0 +1,1370 @@
+{
+  "pages": [
+    {
+      "source": "about/index.html",
+      "destination": "pages/about.md",
+      "url": "/about/",
+      "status": "public"
+    },
+    {
+      "source": "projects/index.html",
+      "destination": "pages/projects.md",
+      "url": "/projects/",
+      "status": "public"
+    },
+    {
+      "source": "bacterial-edge-detection-modeling/index.html",
+      "destination": "_posts/2018-04-04-bacterial-edge-detection-modeling.md",
+      "url": "/bacterial-edge-detection-modeling/",
+      "status": "public",
+      "date": "2018-04-04"
+    },
+    {
+      "source": "committee2015/index.html",
+      "destination": "archives/content/committee2015.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2016/index.html",
+      "destination": "archives/content/committee2016.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2017/index.html",
+      "destination": "archives/content/committee2017.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2018/index.html",
+      "destination": "archives/content/committee2018.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2019/index.html",
+      "destination": "archives/content/committee2019.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2020/index.html",
+      "destination": "archives/content/committee2020.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2021/index.html",
+      "destination": "archives/content/committee2021.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 10
+    },
+    {
+      "source": "committee2022/index.html",
+      "destination": "archives/content/committee2022.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 8
+    },
+    {
+      "source": "committee2023/index.html",
+      "destination": "archives/content/committee2023.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 7
+    },
+    {
+      "source": "committee2024/index.html",
+      "destination": "archives/content/committee2024.md",
+      "status": "archived",
+      "reason": "Past committee",
+      "members": 11
+    },
+    {
+      "source": "first-pcr-and-gel-at-biomakespace/index.html",
+      "destination": "_posts/2017-11-30-first-pcr-and-gel-at-biomakespace.md",
+      "url": "/first-pcr-and-gel-at-biomakespace/",
+      "status": "public",
+      "date": "2017-11-30"
+    },
+    {
+      "source": "molecular-biology-at-makespace/index.html",
+      "destination": "_posts/2017-11-03-molecular-biology-at-makespace.md",
+      "url": "/molecular-biology-at-makespace/",
+      "status": "public",
+      "date": "2017-11-03"
+    },
+    {
+      "source": "openscope-automation/index.html",
+      "destination": "_posts/2017-11-03-openscope-automation.md",
+      "url": "/openscope-automation/",
+      "status": "public",
+      "date": "2017-11-03"
+    },
+    {
+      "source": "openscope-field/index.html",
+      "destination": "_posts/2017-11-03-openscope-field.md",
+      "url": "/openscope-field/",
+      "status": "public",
+      "date": "2017-11-03"
+    },
+    {
+      "source": "talk-andrew-stout/index.html",
+      "destination": "archives/content/talk-andrew-stout.html",
+      "status": "archived",
+      "reason": "Expired 2021 talk announcement"
+    },
+    {
+      "source": "talk-matthew-bennett/index.html",
+      "destination": "archives/content/talk-matthew-bennett.html",
+      "status": "archived",
+      "reason": "Expired 2021 talk announcement"
+    },
+    {
+      "source": "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "destination": "_posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018.md",
+      "url": "/workshop-1-gibson-design-and-pcr-21-october-2018/",
+      "status": "public",
+      "date": "2018-10-21"
+    },
+    {
+      "source": "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "destination": "_posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018.md",
+      "url": "/workshop-2-gibson-assembly-and-transformation-28-october-2018/",
+      "status": "public",
+      "date": "2018-10-28"
+    },
+    {
+      "source": "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "destination": "_posts/2018-11-04-workshop-3-plasmid-miniprep-4-november-2018.md",
+      "url": "/workshop-3-plasmid-miniprep-4-november-2018/",
+      "status": "public",
+      "date": "2018-11-04"
+    },
+    {
+      "source": "workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "destination": "_posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november.md",
+      "url": "/workshop-4-testing-the-gene-circuit-11-november/",
+      "status": "public",
+      "date": "2018-11-11"
+    },
+    {
+      "source": "index.html",
+      "destination": "index.html",
+      "url": "/",
+      "status": "public"
+    },
+    {
+      "source": "blog/index.html",
+      "destination": "pages/blog.html",
+      "url": "/blog/",
+      "status": "public",
+      "reason": "Index of retained technical reports"
+    },
+    {
+      "source": "page2/index.html",
+      "destination": "pages/page2.html",
+      "url": "/page2/",
+      "status": "redirect",
+      "target": "/"
+    },
+    {
+      "source": "page3/index.html",
+      "destination": "pages/page3.html",
+      "url": "/page3/",
+      "status": "redirect",
+      "target": "/"
+    }
+  ],
+  "files": [
+    {
+      "source": "about/index.html",
+      "destination": "pages/about.md",
+      "status": "public",
+      "sha256": "f3f24610422e461f3c2b7850750618ef3eda64c57ad6128f063b22ea6188d220",
+      "local_snapshot": "archives/snapshots/local/about/index.html",
+      "live_snapshot": "archives/snapshots/live/about/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "android-chrome-192x192.png",
+      "destination": "assets/images/brand/android-chrome-192x192.png",
+      "status": "public asset",
+      "sha256": "6a0a03b6e82b20ab257a7c3a427d90a13418180854216edc3f2a9be71e737f81",
+      "local_snapshot": "archives/snapshots/local/android-chrome-192x192.png",
+      "live_snapshot": "archives/snapshots/live/android-chrome-192x192.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "android-chrome-256x256.png",
+      "destination": "assets/images/brand/android-chrome-256x256.png",
+      "status": "public asset",
+      "sha256": "979997f0282e578952064c564089627445c0fbbe44559685ad69393e759b4dd3",
+      "local_snapshot": "archives/snapshots/local/android-chrome-256x256.png",
+      "live_snapshot": "archives/snapshots/live/android-chrome-256x256.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "apple-touch-icon.png",
+      "destination": "assets/images/brand/apple-touch-icon.png",
+      "status": "public asset",
+      "sha256": "4bcc3206b5600198e7102a8f86bdc2c9436113ce586add67ec2886ba22741c79",
+      "local_snapshot": "archives/snapshots/local/apple-touch-icon.png",
+      "live_snapshot": "archives/snapshots/live/apple-touch-icon.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/css/main.css",
+      "destination": "archives/legacy/assets/css/main.css",
+      "status": "archived legacy",
+      "sha256": "811a9faf2b7a6bb59f85ea80d500cdf78a6607101c9ba57d6ba3074127a55e51",
+      "local_snapshot": "archives/snapshots/local/assets/css/main.css",
+      "live_snapshot": "archives/snapshots/live/assets/css/main.css",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/css/main.css.map",
+      "destination": "archives/legacy/assets/css/main.css.map",
+      "status": "archived legacy",
+      "sha256": "5013b9c4f403c146f0f37e8a19b6b5c4494b6dfc8265be76892fc415bc93e0ad",
+      "local_snapshot": "archives/snapshots/local/assets/css/main.css.map",
+      "live_snapshot": "archives/snapshots/live/assets/css/main.css.map",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/about/benchling_workshop1b.png",
+      "destination": "assets/images/society/benchling_workshop1b.png",
+      "status": "public asset",
+      "sha256": "fbd3429c561839ddec9e63d0f368a96bec1bdbcb5575ed34fb0ec55816c0309d",
+      "local_snapshot": "archives/snapshots/local/assets/images/about/benchling_workshop1b.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/about/benchling_workshop1b.png",
+      "referenced_by": [
+        "about/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/about/labphoto21.png",
+      "destination": "assets/images/society/labphoto21.png",
+      "status": "public asset",
+      "sha256": "18dc0c31a8a5695c6cfab566d169220dc4f694d3c6650b6ef2fc2cebc7c186f7",
+      "local_snapshot": "archives/snapshots/local/assets/images/about/labphoto21.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/about/labphoto21.png",
+      "referenced_by": [
+        "about/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/biomaker-logo.png",
+      "destination": "assets/images/sponsors/biomaker-logo.png",
+      "status": "public asset",
+      "sha256": "441ee2bcfaee24623d9b492fe7c169c24bcd9d493eaec7d1d7f238a9174a5f4d",
+      "local_snapshot": "archives/snapshots/local/assets/images/biomaker-logo.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/biomaker-logo.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/coffee.jpg",
+      "destination": "archives/assets/images/coffee.jpg",
+      "status": "archived asset",
+      "sha256": "67f975143a36c81f07d9f5846a0c69f8b2159f8949235b80219021f63b8ff49e",
+      "local_snapshot": "archives/snapshots/local/assets/images/coffee.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/coffee.jpg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/Cenyujia-Wang.png",
+      "destination": "archives/assets/images/committee/Cenyujia-Wang.png",
+      "status": "archived asset",
+      "sha256": "68f85ecf5241b8142ffabb7b86217037ab9d205a8b89b17e85110f64c600380f",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/Cenyujia-Wang.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/Cenyujia-Wang.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "destination": "archives/assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "status": "archived asset",
+      "sha256": "8fd4fabb119af65d19e2642a4fdc6bcf1719d9ea2fa5ad89a74eacd39448c2cb",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/Dhriti-Krinshina-Rao.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/Linhan-Lei.jpg",
+      "destination": "archives/assets/images/committee/Linhan-Lei.jpg",
+      "status": "archived asset",
+      "sha256": "436a2951da3f61667ff56a7d7860f437dddfd7fb9f0360de924cc4d07534337c",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/Linhan-Lei.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/Linhan-Lei.jpg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/William-Cassie.png",
+      "destination": "archives/assets/images/committee/William-Cassie.png",
+      "status": "archived asset",
+      "sha256": "f298d46396275954fc584c04be48a944f75d563caceb4ad45bd69c81581a468c",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/William-Cassie.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/William-Cassie.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/Zijiao-Wang.png",
+      "destination": "archives/assets/images/committee/Zijiao-Wang.png",
+      "status": "archived asset",
+      "sha256": "373a3c5e19422fb89282f9b895913a8c9d9a317aa710650ae7575150fbec407e",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/Zijiao-Wang.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/Zijiao-Wang.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/alex-baker.png",
+      "destination": "archives/assets/images/committee/alex-baker.png",
+      "status": "archived asset",
+      "sha256": "fdc971338a6d54e36f3f444fac82ffea0d92e3f93e7dd442380ccad3b559bda3",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/alex-baker.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/alex-baker.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/anamay-shetty.png",
+      "destination": "archives/assets/images/committee/anamay-shetty.png",
+      "status": "archived asset",
+      "sha256": "57b136bc10487d136916f93151bee5be86acb527eb74c83e1fbdabd4dda9a2d1",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/anamay-shetty.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/anamay-shetty.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/anthony-phung.png",
+      "destination": "archives/assets/images/committee/anthony-phung.png",
+      "status": "archived asset",
+      "sha256": "54194b968e8729ef2f54191f2966840200fee7380b5d44ea0a1e2a92670ceac5",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/anthony-phung.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/anthony-phung.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/camillo-moschner.png",
+      "destination": "archives/assets/images/committee/camillo-moschner.png",
+      "status": "archived asset",
+      "sha256": "bcea0a12d88fdc39846c89da9367f17e77c52079ac85ac84ef4923c97c5fddf1",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/camillo-moschner.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/camillo-moschner.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/chi-ki.png",
+      "destination": "archives/assets/images/committee/chi-ki.png",
+      "status": "archived asset",
+      "sha256": "5b9231f9075995e149686b2dbdad3f4fe8fe49f0d19b3382969197fdcec5dd16",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/chi-ki.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/chi-ki.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/chris-micklem.png",
+      "destination": "archives/assets/images/committee/chris-micklem.png",
+      "status": "archived asset",
+      "sha256": "e6a9c7053b7255e5c2cd4555e44b14cf3a221a2341444f1967395a98bbe4a8d2",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/chris-micklem.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/chris-micklem.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/david-buterez.png",
+      "destination": "archives/assets/images/committee/david-buterez.png",
+      "status": "archived asset",
+      "sha256": "cf5b6e87c7c421fcbf1bc80e13fb0f805b2ec963e4dd7670d2e9892bec096252",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/david-buterez.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/david-buterez.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/emma-jones.png",
+      "destination": "archives/assets/images/committee/emma-jones.png",
+      "status": "archived asset",
+      "sha256": "f43dffde816ded02a8461f86af76ff7d0f848bd57c94029f5e75889c6f22dd38",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/emma-jones.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/emma-jones.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/gabriel-ong.jpg",
+      "destination": "archives/assets/images/committee/gabriel-ong.jpg",
+      "status": "archived asset",
+      "sha256": "a8aed1bf364ce348956eb6f4d6271c7ca96a50045edfb207eefc8f9e659309b7",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/gabriel-ong.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/gabriel-ong.jpg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/georgeos-hardo.jpeg",
+      "destination": "archives/assets/images/committee/georgeos-hardo.jpeg",
+      "status": "archived asset",
+      "sha256": "170572db17eb2d0e96d13b6ba66ae3f0eaac746647c7114b9e40e73c0c2db68a",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/georgeos-hardo.jpeg",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/georgeos-hardo.jpeg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/georgeos-hardo.png",
+      "destination": "archives/assets/images/committee/georgeos-hardo.png",
+      "status": "archived asset",
+      "sha256": "350d5efa06d030bd406f9bce755a06aa3600b7116dec44d028eea6ecfacf8be2",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/georgeos-hardo.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/georgeos-hardo.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/jarrod-shilts.png",
+      "destination": "archives/assets/images/committee/jarrod-shilts.png",
+      "status": "archived asset",
+      "sha256": "320b32f144ad3cabdee15dcef991e11610cbe916b22fcc78426e78dd9c699ed4",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/jarrod-shilts.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/jarrod-shilts.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/kavi-shah.jpeg",
+      "destination": "archives/assets/images/committee/kavi-shah.jpeg",
+      "status": "archived asset",
+      "sha256": "a0a947f42f0b0cea787865aa8aa68ec7534c2257cfb9ca56e6be8a4429041416",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/kavi-shah.jpeg",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/kavi-shah.jpeg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/kavi-shah.png",
+      "destination": "archives/assets/images/committee/kavi-shah.png",
+      "status": "archived asset",
+      "sha256": "09719277f5bf547c687a7fb064d5959bd6be6eac4bb5dc469f9d994790856683",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/kavi-shah.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/kavi-shah.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/kelly-li.png",
+      "destination": "archives/assets/images/committee/kelly-li.png",
+      "status": "archived asset",
+      "sha256": "2b1a95531bb10f30afe5178f53e0ec6add24ab1c9e54a50133c042b55184f91b",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/kelly-li.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/kelly-li.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/kizen-yamaguchi.png",
+      "destination": "archives/assets/images/committee/kizen-yamaguchi.png",
+      "status": "archived asset",
+      "sha256": "7f91fb0396ee8d99c77cd6d286f6d8a9f935ad98d3ef884c77f6904145bdaf05",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/kizen-yamaguchi.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/kizen-yamaguchi.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/committee/sharon-ho.png",
+      "destination": "archives/assets/images/committee/sharon-ho.png",
+      "status": "archived asset",
+      "sha256": "5f9667174d3d8bd9024eb9b66f127b14f0164bbcc4d2d065ce67a764b0b36ec5",
+      "local_snapshot": "archives/snapshots/local/assets/images/committee/sharon-ho.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/committee/sharon-ho.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/cusbs-bacterium.png",
+      "destination": "assets/images/brand/cusbs-bacterium.png",
+      "status": "public asset",
+      "sha256": "7ce93c5eac846e697cdc0aeb451978460d24d9024606114faf805caa938b855a",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs-bacterium.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs-bacterium.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/cusbs-header.png",
+      "destination": "archives/assets/images/cusbs-header.png",
+      "status": "archived asset",
+      "sha256": "c60bc0b2e33a8b5de87f447c8e0f2be5118395b0326d0de0e5c78cc241162b40",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs-header.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs-header.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/cusbs-pfp-nobg.png",
+      "destination": "archives/assets/images/cusbs-pfp-nobg.png",
+      "status": "archived asset",
+      "sha256": "f07c42f35eb8188bc6f21f90a4f18447b98bc612392480f6919145004f0d53e3",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs-pfp-nobg.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs-pfp-nobg.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/cusbs-pfp-wbg.png",
+      "destination": "archives/assets/images/cusbs-pfp-wbg.png",
+      "status": "archived asset",
+      "sha256": "e8d713937d6937d08d16eb60bdcf356e3e128fa47b5fef4eae13c0c184b15a7b",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs-pfp-wbg.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs-pfp-wbg.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/cusbs-screen.png",
+      "destination": "assets/images/brand/cusbs-screen.png",
+      "status": "public asset",
+      "sha256": "76957040307d22543a6eb65221582f2d64743266b90f49ff01dc3bf4d6ee711b",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs-screen.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs-screen.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/cusbs_logo_fixed.svg",
+      "destination": "assets/images/brand/cusbs-logo.svg",
+      "status": "public asset",
+      "sha256": "c4cb98e9ee216c0ad6c063252cd4c69fee363a916ec315a3e92cc18e222e6f33",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs_logo_fixed.svg",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs_logo_fixed.svg",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/cusbs_logo_fixed_wbg.svg",
+      "destination": "archives/assets/images/cusbs_logo_fixed_wbg.svg",
+      "status": "archived asset",
+      "sha256": "ab26e86d7c8def64555a9753a5d741d4ff22844cc9716a4fda62df29414f99a7",
+      "local_snapshot": "archives/snapshots/local/assets/images/cusbs_logo_fixed_wbg.svg",
+      "live_snapshot": "archives/snapshots/live/assets/images/cusbs_logo_fixed_wbg.svg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/deptengineering-logo.png",
+      "destination": "assets/images/sponsors/deptengineering-logo.png",
+      "status": "public asset",
+      "sha256": "6a6efe2db97f1f6c03e24d217e0033cddded7adc1808e3d15d738de7d82e3e05",
+      "local_snapshot": "archives/snapshots/local/assets/images/deptengineering-logo.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/deptengineering-logo.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/feature1.png",
+      "destination": "archives/assets/images/feature1.png",
+      "status": "archived asset",
+      "sha256": "1a034296d69dccf3dda9543932b42fdb2dd70ad675e7360751d169a54a3b739a",
+      "local_snapshot": "archives/snapshots/local/assets/images/feature1.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/feature1.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/feature2.png",
+      "destination": "archives/assets/images/feature2.png",
+      "status": "archived asset",
+      "sha256": "6410b47370f6f9576359c60f78b36edd96a6d3dbdd13b352c041b22b8db838f5",
+      "local_snapshot": "archives/snapshots/local/assets/images/feature2.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/feature2.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/feature3.png",
+      "destination": "archives/assets/images/feature3.png",
+      "status": "archived asset",
+      "sha256": "ea154ee89557c34094537c260f45605e929c11ee87275a683d4db0eb5f3640b8",
+      "local_snapshot": "archives/snapshots/local/assets/images/feature3.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/feature3.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/homemain.png",
+      "destination": "archives/assets/images/homemain.png",
+      "status": "archived asset",
+      "sha256": "c758f7e6dc740f020604b55861cb328414fda26f5e5d4ebe376229c0d15dac0d",
+      "local_snapshot": "archives/snapshots/local/assets/images/homemain.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/homemain.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/igem.png",
+      "destination": "assets/images/brand/igem.png",
+      "status": "public asset",
+      "sha256": "6c7f46d08ff1d1885de5b1a1c4161b2db1c200665a3c40357afd9165d5ee32da",
+      "local_snapshot": "archives/snapshots/local/assets/images/igem.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/igem.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/new-header.jpg",
+      "destination": "archives/assets/images/new-header.jpg",
+      "status": "archived asset",
+      "sha256": "c4717939dab967423e325e3cc51f301d793bd06b75fd74558208141e1493a4cf",
+      "local_snapshot": "archives/snapshots/local/assets/images/new-header.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/new-header.jpg",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/new-header2.jpg",
+      "destination": "assets/images/society/workshop.jpg",
+      "status": "public asset",
+      "sha256": "f187369514b8a55b3bf77a4f0b8a90359bdfed44677851ff18a58b626b36aa1c",
+      "local_snapshot": "archives/snapshots/local/assets/images/new-header2.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/new-header2.jpg",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/oldheader.png",
+      "destination": "archives/assets/images/oldheader.png",
+      "status": "archived asset",
+      "sha256": "e741d18a474e71ab2e23511875113ddde5918fcb23469d96427f13136c2247c0",
+      "local_snapshot": "archives/snapshots/local/assets/images/oldheader.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/oldheader.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/openplant-logo.png",
+      "destination": "assets/images/sponsors/openplant-logo.png",
+      "status": "public asset",
+      "sha256": "ec5f60bf509ca32b95e3ad53c006c10d59440eed367ab86a7d0eada6bb83c9c0",
+      "local_snapshot": "archives/snapshots/local/assets/images/openplant-logo.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/openplant-logo.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "destination": "assets/images/reports/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "status": "public asset",
+      "sha256": "07cb0b84015156a24f8120da2eae125cb54e832a1bb9f43a9864d1389c75c917",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-molecular-biology-at-makespace/01.jpg",
+      "referenced_by": [
+        "molecular-biology-at-makespace/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "destination": "assets/images/reports/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "status": "public asset",
+      "sha256": "ded811b27091fb8d87554bd419686342f29a6b8f375141b3c38a1bcae9f8edcd",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-molecular-biology-at-makespace/02.jpg",
+      "referenced_by": [
+        "molecular-biology-at-makespace/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "destination": "assets/images/reports/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "status": "public asset",
+      "sha256": "26bb875297dc62221fe22ee939f1a00e761510474ce3d9997616d0ee13816802",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-molecular-biology-at-makespace/03.jpg",
+      "referenced_by": [
+        "molecular-biology-at-makespace/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "destination": "assets/images/reports/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "status": "public asset",
+      "sha256": "794775c58e01f02e9a5fc2fcfd924b44c3c66cf987850c4a11d4c8566a240e82",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-molecular-biology-at-makespace/04.jpg",
+      "referenced_by": [
+        "molecular-biology-at-makespace/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/progress1.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/progress1.jpg",
+      "status": "public asset",
+      "sha256": "20e4d8a82c19e324cf6aeb4cb8779dd26fac8637f61631e7bc249505cf658d81",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/progress1.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/progress1.jpg",
+      "referenced_by": [
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/progress2.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/progress2.jpg",
+      "status": "public asset",
+      "sha256": "641755dc35a526010705e3facfeb0bb9a6a93be895d9881eed29db8912043b4f",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/progress2.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/progress2.jpg",
+      "referenced_by": [
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/progress3.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/progress3.jpg",
+      "status": "public asset",
+      "sha256": "8dc02933eb07a75973209bc5887a9007fd4a58784e5eaa1eef626a1772be5c1f",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/progress3.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/progress3.jpg",
+      "referenced_by": [
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/progress4.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/progress4.jpg",
+      "status": "public asset",
+      "sha256": "ab9d6e215cffa328c861f897708390b110c0ca409316e86a917b43108703661c",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/progress4.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/progress4.jpg",
+      "referenced_by": [
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/progress5.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/progress5.jpg",
+      "status": "public asset",
+      "sha256": "55ec94303b9ccb1d0e0a366b87fe6f4dbddeadc171a106fd9be90bf0387cb4fb",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/progress5.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/progress5.jpg",
+      "referenced_by": [
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/progress6.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/progress6.jpg",
+      "status": "public asset",
+      "sha256": "d837e88eb009cb4e7ddea99e20b9aca9d24b77fcc5e53b77a5aaf689099132d0",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/progress6.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/progress6.jpg",
+      "referenced_by": [
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-3-openscope-automation/shapeoko.jpg",
+      "destination": "assets/images/reports/2017-11-3-openscope-automation/shapeoko.jpg",
+      "status": "public asset",
+      "sha256": "cba5fcd3be9815e8479b3772cdd9f60885d6dbfc6f45c27b63ed780ce20d4726",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-3-openscope-automation/shapeoko.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-3-openscope-automation/shapeoko.jpg",
+      "referenced_by": [
+        "projects/index.html",
+        "openscope-automation/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "destination": "assets/images/reports/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "status": "public asset",
+      "sha256": "8ae4c62d45bc1c8e28fa795e91d442687ddf2935a8997e2dcbe5867f6f148813",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2017-11-30-first-pcr-and-gel-at-biomakespace/1.jpg",
+      "referenced_by": [
+        "first-pcr-and-gel-at-biomakespace/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "destination": "assets/images/reports/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "status": "public asset",
+      "sha256": "06ef30c2f57991b0a2fe0d48d5a5b18173ad0368cfdaf249d81ffb528247877a",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/1.jpg",
+      "referenced_by": [
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "destination": "assets/images/reports/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "status": "public asset",
+      "sha256": "83a7e2fb5477590bd817e38cf933b14ca2a8e8781b7b2f830e27c24af650d51c",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018/2.jpg",
+      "referenced_by": [
+        "workshop-1-gibson-design-and-pcr-21-october-2018/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "destination": "assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "status": "public asset",
+      "sha256": "268f75e8c6387d1310f7f07da5baf71045e8b9a685b428ad651d6b6051cd23c1",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/1.jpg",
+      "referenced_by": [
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "destination": "assets/images/reports/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "status": "public asset",
+      "sha256": "0d7a40db600373440723cfe90bdd88ba8a160753937a929763fc6ad0f9674016",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018/2.jpg",
+      "referenced_by": [
+        "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "destination": "assets/images/reports/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "status": "public asset",
+      "sha256": "85852c9afcac562d833d0c896ba3f0e3f3fb5e2bf11d8e24ee91eb9d0707b822",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/1.jpg",
+      "referenced_by": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "destination": "assets/images/reports/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "status": "public asset",
+      "sha256": "78e67e1148f914f46f41706ca9902083c4fd0dd887c4a5b755de38fa3fd4f0b9",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/2.jpg",
+      "referenced_by": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "destination": "assets/images/reports/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "status": "public asset",
+      "sha256": "0133a9da21024f7dbefc23678041d8b2b8df4adb0585bf3c8cebcabcb353caaf",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november/3.png",
+      "referenced_by": [
+        "workshop-4-testing-the-gene-circuit-11-november/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "destination": "assets/images/reports/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "status": "public asset",
+      "sha256": "8a9aa95ff32e23b18b39050ca2994764ccf07c375b0263d8a4a2d2b4cf53886e",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-11-4-workshop-3-plasmid-miniprep-4-november-2018/1.jpg",
+      "referenced_by": [
+        "workshop-3-plasmid-miniprep-4-november-2018/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "destination": "assets/images/reports/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "status": "public asset",
+      "sha256": "c58e4bd71c912dab7dd176c0377f43d1eae4551e0d0f1a6e38e43efea7619e47",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif",
+      "referenced_by": [
+        "projects/index.html",
+        "bacterial-edge-detection-modeling/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "destination": "archives/assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "status": "archived asset",
+      "sha256": "954c8783b9d3623c3631f2ac796c8e5e6f2cbcaa9e83a6ce5f604713da5fd902",
+      "local_snapshot": "archives/snapshots/local/assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/posts/2021-12-10-talk-matthew-bennett/2021-12-10-talk-matthew-bennett.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/profile.png",
+      "destination": "archives/assets/images/profile.png",
+      "status": "archived asset",
+      "sha256": "39c4f0720c0b9f829e3dc8b644228be492ea900026f4057974840d54b149bb5d",
+      "local_snapshot": "archives/snapshots/local/assets/images/profile.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/profile.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/images/projects/microbial-interaction-engineering.png",
+      "destination": "assets/images/projects/microbial-interaction-engineering.png",
+      "status": "public asset",
+      "sha256": "9cdd44fd64c6a9331218cee195bb07e62c5dac024630ee373ae4b874807a7e94",
+      "local_snapshot": "archives/snapshots/local/assets/images/projects/microbial-interaction-engineering.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/projects/microbial-interaction-engineering.png",
+      "referenced_by": [
+        "projects/index.html"
+      ]
+    },
+    {
+      "source": "assets/images/synbiosoc-logo.png",
+      "destination": "archives/assets/images/synbiosoc-logo.png",
+      "status": "archived asset",
+      "sha256": "6e1abdfddf2df789e72267a914b39b28193e3f2fe90f9d9a8054c06c4bf5f04f",
+      "local_snapshot": "archives/snapshots/local/assets/images/synbiosoc-logo.png",
+      "live_snapshot": "archives/snapshots/live/assets/images/synbiosoc-logo.png",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/js/lunr/lunr-en.js",
+      "destination": "archives/legacy/assets/js/lunr/lunr-en.js",
+      "status": "archived legacy",
+      "sha256": "455dd8504356827ccf085274d4fd54ae29b0d906e993b3ecd28a8a9b290cd7f5",
+      "local_snapshot": "archives/snapshots/local/assets/js/lunr/lunr-en.js",
+      "live_snapshot": "archives/snapshots/live/assets/js/lunr/lunr-en.js",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/js/lunr/lunr-gr.js",
+      "destination": "archives/legacy/assets/js/lunr/lunr-gr.js",
+      "status": "archived legacy",
+      "sha256": "0827c32307481e7848319577b210d01aa7dfe80e2317f358519971cd38f36167",
+      "local_snapshot": "archives/snapshots/local/assets/js/lunr/lunr-gr.js",
+      "live_snapshot": "archives/snapshots/live/assets/js/lunr/lunr-gr.js",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/js/lunr/lunr-store.js",
+      "destination": "archives/legacy/assets/js/lunr/lunr-store.js",
+      "status": "archived legacy",
+      "sha256": "70f0f00b86fd6992d3e0873c7e05331a83675d2cbda97776257d6dcaff5e92b6",
+      "local_snapshot": "archives/snapshots/local/assets/js/lunr/lunr-store.js",
+      "live_snapshot": "archives/snapshots/live/assets/js/lunr/lunr-store.js",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/js/lunr/lunr.js",
+      "destination": "archives/legacy/assets/js/lunr/lunr.js",
+      "status": "archived legacy",
+      "sha256": "9431726f05c0eae2a6e54dc197709422869f25cad44f2430d2fb7ddae80cc717",
+      "local_snapshot": "archives/snapshots/local/assets/js/lunr/lunr.js",
+      "live_snapshot": "archives/snapshots/live/assets/js/lunr/lunr.js",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/js/lunr/lunr.min.js",
+      "destination": "archives/legacy/assets/js/lunr/lunr.min.js",
+      "status": "archived legacy",
+      "sha256": "0c50d9002b85780a842afffb567bb54ede402dae7c6dc5997a018614d8044fc8",
+      "local_snapshot": "archives/snapshots/local/assets/js/lunr/lunr.min.js",
+      "live_snapshot": "archives/snapshots/live/assets/js/lunr/lunr.min.js",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/js/main.min.js",
+      "destination": "archives/legacy/assets/js/main.min.js",
+      "status": "archived legacy",
+      "sha256": "d7d188f6c8f8c4df10ebfb10a1921ccb1d384817a0178373ce2ae9abd7e7bd66",
+      "local_snapshot": "archives/snapshots/local/assets/js/main.min.js",
+      "live_snapshot": "archives/snapshots/live/assets/js/main.min.js",
+      "referenced_by": []
+    },
+    {
+      "source": "assets/term_card/termcard.png",
+      "destination": "archives/assets/term_card/termcard.png",
+      "status": "archived asset",
+      "sha256": "4db43428749c9d14c1795a776872179c1504d183285089c3a7702683bb53b8e3",
+      "local_snapshot": "archives/snapshots/local/assets/term_card/termcard.png",
+      "live_snapshot": "archives/snapshots/live/assets/term_card/termcard.png",
+      "referenced_by": []
+    },
+    {
+      "source": "bacterial-edge-detection-modeling/index.html",
+      "destination": "_posts/2018-04-04-bacterial-edge-detection-modeling.md",
+      "status": "public",
+      "sha256": "cd9035cbf547a923b0e7895af3c6da6dade265109cd978d0b8be74248b980885",
+      "local_snapshot": "archives/snapshots/local/bacterial-edge-detection-modeling/index.html",
+      "live_snapshot": "archives/snapshots/live/bacterial-edge-detection-modeling/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "banner.js",
+      "destination": "archives/legacy/banner.js",
+      "status": "archived legacy",
+      "sha256": "1acefb67e31a142b36489c416a252a4b7dd73e819ae56ad85e4186fa9f82b497",
+      "local_snapshot": "archives/snapshots/local/banner.js",
+      "live_snapshot": "archives/snapshots/live/banner.js",
+      "referenced_by": []
+    },
+    {
+      "source": "blog/index.html",
+      "destination": "pages/blog.html",
+      "status": "public",
+      "sha256": "c432a4f0aff7ff0a8431f03b374584b2ef5e695975ade4c13fee5047e90d238c",
+      "local_snapshot": "archives/snapshots/local/blog/index.html",
+      "live_snapshot": "archives/snapshots/live/blog/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "browserconfig.xml",
+      "destination": "archives/legacy/browserconfig.xml",
+      "status": "archived legacy",
+      "sha256": "c348b0d6df3d900efef7ae4b4dfc8b62b1737b04d09d4584fef243211c266866",
+      "local_snapshot": "archives/snapshots/local/browserconfig.xml",
+      "live_snapshot": "archives/snapshots/live/browserconfig.xml",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2015/index.html",
+      "destination": "archives/content/committee2015.md",
+      "status": "archived",
+      "sha256": "d68069e8ec101a51f81ca0940724ec92773544fc7809a5981339ddc51d4e1d97",
+      "local_snapshot": "archives/snapshots/local/committee2015/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2015/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2016/index.html",
+      "destination": "archives/content/committee2016.md",
+      "status": "archived",
+      "sha256": "7e49bd5a48f0309043a229c994c7fda899b0fae2d86d7dee00cc3cdee1c5c04e",
+      "local_snapshot": "archives/snapshots/local/committee2016/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2016/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2017/index.html",
+      "destination": "archives/content/committee2017.md",
+      "status": "archived",
+      "sha256": "741bccde6630ac9ea76782ce1ed7c9db77dd898e271a2a4432c7d853873224ce",
+      "local_snapshot": "archives/snapshots/local/committee2017/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2017/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2018/index.html",
+      "destination": "archives/content/committee2018.md",
+      "status": "archived",
+      "sha256": "3302b00bd094e94b13b6c8bf266080f2bcc44b14c8d586514141802328c0ebf8",
+      "local_snapshot": "archives/snapshots/local/committee2018/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2018/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2019/index.html",
+      "destination": "archives/content/committee2019.md",
+      "status": "archived",
+      "sha256": "98b60936b807f6857c203536597e9df7a5fbf3a351f3a825ebc5135a7fd480af",
+      "local_snapshot": "archives/snapshots/local/committee2019/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2019/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2020/index.html",
+      "destination": "archives/content/committee2020.md",
+      "status": "archived",
+      "sha256": "10b03087d6387123490d4925da28ad860fd0bafdf62d02ad7729a957ac057633",
+      "local_snapshot": "archives/snapshots/local/committee2020/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2020/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2021/index.html",
+      "destination": "archives/content/committee2021.md",
+      "status": "archived",
+      "sha256": "0b0024e0d738d410726a6e38ae568a4fc63653c18078704146fd68ce7779220d",
+      "local_snapshot": "archives/snapshots/local/committee2021/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2021/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2022/index.html",
+      "destination": "archives/content/committee2022.md",
+      "status": "archived",
+      "sha256": "4cf58370bb81c37e7d5ac3a1aefebfdc24c60f765bf82ba9e67b143a9117b0c0",
+      "local_snapshot": "archives/snapshots/local/committee2022/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2022/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2023/index.html",
+      "destination": "archives/content/committee2023.md",
+      "status": "archived",
+      "sha256": "2747cc93188d656c417b09decdef05be8c0b36005613b1001c5bf63cac79c09c",
+      "local_snapshot": "archives/snapshots/local/committee2023/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2023/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "committee2024/index.html",
+      "destination": "archives/content/committee2024.md",
+      "status": "archived",
+      "sha256": "088af54159e58eae80a0f29b1ed8cd4fcc21e30e8e3174505327a31df3f80bad",
+      "local_snapshot": "archives/snapshots/local/committee2024/index.html",
+      "live_snapshot": "archives/snapshots/live/committee2024/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "favicon-16x16.png",
+      "destination": "assets/images/brand/favicon-16x16.png",
+      "status": "public asset",
+      "sha256": "9fec4aa177c69690378d5c5ac49d2865fe05cea906807fd8db3fc2991ac9d3fc",
+      "local_snapshot": "archives/snapshots/local/favicon-16x16.png",
+      "live_snapshot": "archives/snapshots/live/favicon-16x16.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "favicon-32x32.png",
+      "destination": "assets/images/brand/favicon-32x32.png",
+      "status": "public asset",
+      "sha256": "0c10180b481e4dfd9086adf34207988a694ed6ec8b68926d1ce8682a6fbcff50",
+      "local_snapshot": "archives/snapshots/local/favicon-32x32.png",
+      "live_snapshot": "archives/snapshots/live/favicon-32x32.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "favicon.ico",
+      "destination": "assets/images/brand/favicon.ico",
+      "status": "public asset",
+      "sha256": "2f428b1fd94a58bd17bf5f5727c159598322f145e8c9829194751086ae433fd5",
+      "local_snapshot": "archives/snapshots/local/favicon.ico",
+      "live_snapshot": "archives/snapshots/live/favicon.ico",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "feed.xml",
+      "destination": "archives/legacy/feed.xml",
+      "status": "archived legacy",
+      "sha256": "cf40705356f437ec6b6220a54d37a1007800373adee5a67b41b00cf95ee6ebd1",
+      "local_snapshot": "archives/snapshots/local/feed.xml",
+      "live_snapshot": "archives/snapshots/live/feed.xml",
+      "referenced_by": []
+    },
+    {
+      "source": "first-pcr-and-gel-at-biomakespace/index.html",
+      "destination": "_posts/2017-11-30-first-pcr-and-gel-at-biomakespace.md",
+      "status": "public",
+      "sha256": "283dde9bd63722ba03453b6568534edf8a957bb2843e09a02d1bd0030db20e82",
+      "local_snapshot": "archives/snapshots/local/first-pcr-and-gel-at-biomakespace/index.html",
+      "live_snapshot": "archives/snapshots/live/first-pcr-and-gel-at-biomakespace/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "index.html",
+      "destination": "index.html",
+      "status": "public",
+      "sha256": "f37cf374dc5c3b397acdf94e2699cd16d26dc8b7c6b0ba437572613622291e19",
+      "local_snapshot": "archives/snapshots/local/index.html",
+      "live_snapshot": "archives/snapshots/live/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "minimal-mistakes-jekyll.gemspec",
+      "destination": "archives/legacy/minimal-mistakes-jekyll.gemspec",
+      "status": "archived legacy",
+      "sha256": "caba0fe3558e459422a3c496fb4b3c5c65ae99db9fa988732f66a214304ff046",
+      "local_snapshot": "archives/snapshots/local/minimal-mistakes-jekyll.gemspec",
+      "live_snapshot": "archives/snapshots/live/minimal-mistakes-jekyll.gemspec",
+      "referenced_by": []
+    },
+    {
+      "source": "molecular-biology-at-makespace/index.html",
+      "destination": "_posts/2017-11-03-molecular-biology-at-makespace.md",
+      "status": "public",
+      "sha256": "0832ecb97b98983452407e90017f42f32a584f6fcf8e5f04fbb742cc3868ee90",
+      "local_snapshot": "archives/snapshots/local/molecular-biology-at-makespace/index.html",
+      "live_snapshot": "archives/snapshots/live/molecular-biology-at-makespace/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "mstile-150x150.png",
+      "destination": "assets/images/brand/mstile-150x150.png",
+      "status": "public asset",
+      "sha256": "e513a7da6140b3cf2d072ac8ecde01edb3900458948f34ed7d60f8f0588e4bcb",
+      "local_snapshot": "archives/snapshots/local/mstile-150x150.png",
+      "live_snapshot": "archives/snapshots/live/mstile-150x150.png",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "openscope-automation/index.html",
+      "destination": "_posts/2017-11-03-openscope-automation.md",
+      "status": "public",
+      "sha256": "af78f0b464b5f3b8f191958a910fd38bc4cd9d7e9a24adce6d5e1be8204a6b5f",
+      "local_snapshot": "archives/snapshots/local/openscope-automation/index.html",
+      "live_snapshot": "archives/snapshots/live/openscope-automation/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "openscope-field/index.html",
+      "destination": "_posts/2017-11-03-openscope-field.md",
+      "status": "public",
+      "sha256": "b694e26a59b1d5889a68cdf02689b610990779437503ec3e6ee1cd0eda62d95d",
+      "local_snapshot": "archives/snapshots/local/openscope-field/index.html",
+      "live_snapshot": "archives/snapshots/live/openscope-field/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "page2/index.html",
+      "destination": "pages/page2.html",
+      "status": "redirect",
+      "sha256": "fb8595d86f1938a5c67b777b5f885ba8d1299b58b7a2c7fefe16d74333d3ebce",
+      "local_snapshot": "archives/snapshots/local/page2/index.html",
+      "live_snapshot": "archives/snapshots/live/page2/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "page3/index.html",
+      "destination": "pages/page3.html",
+      "status": "redirect",
+      "sha256": "0e2d984af194ab9ede4550c8b85cc0a13be5f93689461d154d0b04bf15ec7aae",
+      "local_snapshot": "archives/snapshots/local/page3/index.html",
+      "live_snapshot": "archives/snapshots/live/page3/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "projects/index.html",
+      "destination": "pages/projects.md",
+      "status": "public",
+      "sha256": "70a07e005043ea2dee0e2b12aae042a7c7391f291a1e3d00465d3792cec2ad8f",
+      "local_snapshot": "archives/snapshots/local/projects/index.html",
+      "live_snapshot": "archives/snapshots/live/projects/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "robots.txt",
+      "destination": "archives/legacy/robots.txt",
+      "status": "archived legacy",
+      "sha256": "6ef2b1c20eb40fa1cd7f92dc5da45e7caf573d3a02e272b8512377f71b19c0a5",
+      "local_snapshot": "archives/snapshots/local/robots.txt",
+      "live_snapshot": "archives/snapshots/live/robots.txt",
+      "referenced_by": []
+    },
+    {
+      "source": "safari-pinned-tab.svg",
+      "destination": "assets/images/brand/safari-pinned-tab.svg",
+      "status": "public asset",
+      "sha256": "1ebea40308b98cc279589c1059df4977e6448684042d57fe676462f67526387d",
+      "local_snapshot": "archives/snapshots/local/safari-pinned-tab.svg",
+      "live_snapshot": "archives/snapshots/live/safari-pinned-tab.svg",
+      "referenced_by": [
+        "index.html"
+      ]
+    },
+    {
+      "source": "screenshot-layouts.png",
+      "destination": "archives/legacy/screenshot-layouts.png",
+      "status": "archived legacy",
+      "sha256": "cd948be9c83d3a528bc9b55e86708d2f012749c4f09e9f34c6598b69d18a128a",
+      "local_snapshot": "archives/snapshots/local/screenshot-layouts.png",
+      "live_snapshot": "archives/snapshots/live/screenshot-layouts.png",
+      "referenced_by": []
+    },
+    {
+      "source": "screenshot.png",
+      "destination": "archives/legacy/screenshot.png",
+      "status": "archived legacy",
+      "sha256": "057ca8db22a3f260e388c73cee04dc2e49a00f7f2ec32cde809a9de9f46ce6b7",
+      "local_snapshot": "archives/snapshots/local/screenshot.png",
+      "live_snapshot": "archives/snapshots/live/screenshot.png",
+      "referenced_by": []
+    },
+    {
+      "source": "site.webmanifest",
+      "destination": "archives/legacy/site.webmanifest",
+      "status": "archived legacy",
+      "sha256": "6f0f2424553b90c57af3b114fb382d57c7dec7e10b49f8f81da63e6f23b6446f",
+      "local_snapshot": "archives/snapshots/local/site.webmanifest",
+      "live_snapshot": "archives/snapshots/live/site.webmanifest",
+      "referenced_by": []
+    },
+    {
+      "source": "sitemap.xml",
+      "destination": "archives/legacy/sitemap.xml",
+      "status": "archived legacy",
+      "sha256": "f114351d7974a6758b2855f371db657a2b3c0ff62a91c7c6914dbb64b15109ab",
+      "local_snapshot": "archives/snapshots/local/sitemap.xml",
+      "live_snapshot": "archives/snapshots/live/sitemap.xml",
+      "referenced_by": []
+    },
+    {
+      "source": "staticman.yml",
+      "destination": "archives/legacy/staticman.yml",
+      "status": "archived legacy",
+      "sha256": "db323752a85ba80e07c03761d5a5455c5a542fa0d38e9e512fbd3b7ce2e9f33f",
+      "local_snapshot": "archives/snapshots/local/staticman.yml",
+      "live_snapshot": "archives/snapshots/live/staticman.yml",
+      "referenced_by": []
+    },
+    {
+      "source": "talk-andrew-stout/index.html",
+      "destination": "archives/content/talk-andrew-stout.html",
+      "status": "archived",
+      "sha256": "384239d036aa6bec52e558094d682a15ccc0c9bcd43f898969e9b3db8526b897",
+      "local_snapshot": "archives/snapshots/local/talk-andrew-stout/index.html",
+      "live_snapshot": "archives/snapshots/live/talk-andrew-stout/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "talk-matthew-bennett/index.html",
+      "destination": "archives/content/talk-matthew-bennett.html",
+      "status": "archived",
+      "sha256": "70a56c157442d13a09757ac417656a386da775f966a1fbaf41ef5ed28698a009",
+      "local_snapshot": "archives/snapshots/local/talk-matthew-bennett/index.html",
+      "live_snapshot": "archives/snapshots/live/talk-matthew-bennett/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "destination": "_posts/2018-10-21-workshop-1-gibson-design-and-pcr-21-october-2018.md",
+      "status": "public",
+      "sha256": "3c9485f6ab997b7e403ddda11e38a422dde5e98209c74d3c102e17a94192eb55",
+      "local_snapshot": "archives/snapshots/local/workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "live_snapshot": "archives/snapshots/live/workshop-1-gibson-design-and-pcr-21-october-2018/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "destination": "_posts/2018-10-28-workshop-2-gibson-assembly-and-transformation-28-october-2018.md",
+      "status": "public",
+      "sha256": "18ae14adf930038a8ae9fa8c1ffda021a871450c00404f9037a5a2327cba87db",
+      "local_snapshot": "archives/snapshots/local/workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "live_snapshot": "archives/snapshots/live/workshop-2-gibson-assembly-and-transformation-28-october-2018/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "destination": "_posts/2018-11-04-workshop-3-plasmid-miniprep-4-november-2018.md",
+      "status": "public",
+      "sha256": "fa227213e85bfca9556ae0747ff710a7ff5dd7a9408944556375a360b70b89dc",
+      "local_snapshot": "archives/snapshots/local/workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "live_snapshot": "archives/snapshots/live/workshop-3-plasmid-miniprep-4-november-2018/index.html",
+      "referenced_by": []
+    },
+    {
+      "source": "workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "destination": "_posts/2018-11-11-workshop-4-testing-the-gene-circuit-11-november.md",
+      "status": "public",
+      "sha256": "23f619d5316808bab347c3908bf535a82701d3618f2214aa00f1ef537f7f36c8",
+      "local_snapshot": "archives/snapshots/local/workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "live_snapshot": "archives/snapshots/live/workshop-4-testing-the-gene-circuit-11-november/index.html",
+      "referenced_by": []
+    }
+  ]
+}

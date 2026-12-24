@@ -1,0 +1,9 @@
+---
+- label: About
+  url: "/about/"
+- label: Committee
+  url: "/committee/"
+- label: Blog
+  url: "/blog/"
+- label: Projects
+  url: "/projects/"

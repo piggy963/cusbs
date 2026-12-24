@@ -1,0 +1,525 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.24.0 by Michael Rose
+  Copyright 2013-2020 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Bacterial Edge Detection Modeling - Cambridge University Synthetic Biology Society</title>
+<meta name="description" content="As Lent term comes to a close, the members of the computational subteam of the Bioproject have been wrapping up the coding of the model edge detector system. After some struggles with constants and boundary conditions, we finally succeeded in producing a program that simulates the edge detection circuit!">
+
+
+  <meta name="author" content="Your Name">
+  
+  <meta property="article:author" content="Your Name">
+  
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Cambridge University Synthetic Biology Society">
+<meta property="og:title" content="Bacterial Edge Detection Modeling">
+<meta property="og:url" content="http://localhost:4000/bacterial-edge-detection-modeling/">
+
+
+  <meta property="og:description" content="As Lent term comes to a close, the members of the computational subteam of the Bioproject have been wrapping up the coding of the model edge detector system. After some struggles with constants and boundary conditions, we finally succeeded in producing a program that simulates the edge detection circuit!">
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2018-04-04T00:00:00+01:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="http://localhost:4000/bacterial-edge-detection-modeling/">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "Person",
+      "name": "Cambridge University Synthetic Biology Society",
+      "url": "http://localhost:4000/"
+    
+  }
+</script>
+
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/css/all.min.css"></noscript>
+
+
+
+    <!-- start custom head snippets -->
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body class="layout--single">
+    <nav class="skip-links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/cusbs_logo_fixed.svg" alt=" "></a>
+        
+        <a class="site-title" href="/">
+           
+          
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/about/">About</a>
+            </li><li class="masthead__menu-item">
+              <a href="/committee2023/">Committee</a>
+            </li><li class="masthead__menu-item">
+              <a href="/blog/">Blog</a>
+            </li><li class="masthead__menu-item">
+              <a href="/projects/">Projects</a>
+            </li></ul>
+        
+        <button class="search__toggle" type="button">
+          <span class="visually-hidden">Toggle search</span>
+          <i class="fas fa-search"></i>
+        </button>
+        
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">Toggle menu</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    <div class="initial-content">
+      
+
+
+
+<div id="main" role="main">
+  
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Bacterial Edge Detection Modeling">
+    <meta itemprop="description" content="As Lent term comes to a close, the members of the computational subteam of the Bioproject have been wrapping up the coding of the model edge detector system. After some struggles with constants and boundary conditions, we finally succeeded in producing a program that simulates the edge detection circuit!">
+    <meta itemprop="datePublished" content="2018-04-04T00:00:00+01:00">
+    
+
+    <div class="page__inner-wrap">
+      
+        <header>
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">
+            <a href="http://localhost:4000/bacterial-edge-detection-modeling/" class="u-url" itemprop="url">Bacterial Edge Detection Modeling
+</a>
+          </h1>
+          
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+        </header>
+      
+
+      <section class="page__content e-content" itemprop="text">
+        
+        <p>As Lent term comes to a close, the members of the computational subteam of the Bioproject have been wrapping up the coding of the model edge detector system. After some struggles with constants and boundary conditions, we finally succeeded in producing a program that simulates the edge detection circuit!</p>
+
+<figure>
+	<img src="../assets/images/posts/2018-4-4-bacterial-edge-detection-modeling/1.gif" />
+</figure>
+
+<p>The edge detector works by instructing bacteria under darkness to produce AHL, a diffusible molecule that can turn on gene expression, and CI, a non-diffusable molecule that can turn off gene expression. β-galactosidase, the gene required to ‘ink’ the petri dish with an image, is placed under the control of both these molecules. Since bacteria in darkness produce both molecules, they are unable to produce β-galactosidase due to the effect of the CI. Bacteria exposed to light on the other hand, produce neither molecule and are unable to produce β-galactosidase due to the lack of AHL. On the boundary between darkness and light however, the AHL from light-exposed bacteria can diffuse a short distance into the lit region, effectively giving them AHL without CI. These bacteria can then produce the ink!</p>
+
+<p>To model the behaviour of the edge detector, we had to figure out how the production of AHL and CI responded to light, and how the production of β-galactosidase responded to the concentrations of the two transcription factors. Furthermore, we had to model the diffusion of the AHL. We obtained equations describing these behaviours from the paper that first reported the edge detector (Tabor et al, 2009), and wrote numerical approximations of the derivatives required for the diffusion equation. Looping over time and solving the diffusion equation, we could see the edges slowly appear over 24 hours of culture. But since we simulated it, it only took a couple of seconds on the computer!</p>
+
+<p>Going forward, we are hoping to further explore this model under different conditions to give us new insights, and to develop our own maths that might produce even more complex behaviours. Feel free to use the source code at <a href="https://github.com/barrinalo/cusbsedgedetectionmodelling">https://github.com/barrinalo/cusbsedgedetectionmodelling</a>!</p>
+
+<p><strong>Reference</strong></p>
+
+<p>Jeffrey J. Tabor, Howard M. Salis, Zachary Booth Simpson, Aaron A. Chevalier, Anselm Levskaya, Edward M. Marcotte, Christopher A. Voigt, Andrew D. Ellington, A Synthetic Genetic Edge Detection Program, Cell, Volume 137, Issue 7, 2009, Pages 1272-1281, ISSN 0092-8674, <a href="https://doi.org/10.1016/j.cell.2009.04.048">https://doi.org/10.1016/j.cell.2009.04.048</a>.</p>
+
+        
+      </section>
+
+      <footer class="page__meta">
+        
+        
+  
+
+
+  
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> Tags: </strong>
+    <span itemprop="keywords">
+    
+      <a href="/tags/#biological-project" class="page__taxonomy-item p-category" rel="tag">biological project</a>
+    
+    </span>
+  </p>
+
+
+
+
+        
+
+  <p class="page__date"><strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong> <time class="dt-published" datetime="2018-04-04T00:00:00+01:00">April 4, 2018</time></p>
+
+      </footer>
+
+      <section class="page__share">
+  
+    <h4 class="page__share-title">Share on</h4>
+  
+
+  <a href="https://twitter.com/intent/tweet?text=Bacterial+Edge+Detection+Modeling%20http%3A%2F%2Flocalhost%3A4000%2Fbacterial-edge-detection-modeling%2F" class="btn btn--twitter" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Twitter"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span> Twitter</span></a>
+
+  <a href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Flocalhost%3A4000%2Fbacterial-edge-detection-modeling%2F" class="btn btn--facebook" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on Facebook"><i class="fab fa-fw fa-facebook" aria-hidden="true"></i><span> Facebook</span></a>
+
+  <a href="https://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Flocalhost%3A4000%2Fbacterial-edge-detection-modeling%2F" class="btn btn--linkedin" onclick="window.open(this.href, 'window', 'left=20,top=20,width=500,height=500,toolbar=1,resizable=0'); return false;" title="Share on LinkedIn"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i><span> LinkedIn</span></a>
+</section>
+
+
+      
+  <nav class="pagination">
+    
+      <a href="/first-pcr-and-gel-at-biomakespace/" class="pagination--pager" title="First PCR and Gel at Biomakespace
+">Previous</a>
+    
+    
+      <a href="/workshop-1-gibson-design-and-pcr-21-october-2018/" class="pagination--pager" title="Workshop 1 - Gibson design and PCR (21 October 2018)
+">Next</a>
+    
+  </nav>
+
+    </div>
+
+    
+  </article>
+
+  
+  
+    <div class="page__related">
+      <h2 class="page__related-title">You may also enjoy</h2>
+      <div class="grid__wrapper">
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/talk-matthew-bennett/" rel="permalink">Talk - Multicellular synthetic biology; Understanding the design principles of intercellular communication
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">It is a pleasure to announce that the CU SynBioSoc Michaelmas Keynote this year will be delivered, over Zoom, by Professor Matthew Bennett (Departments of Bi...</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/talk-andrew-stout/" rel="permalink">Talk - A Talk on Genetic Engineering Opportunities For Cultured Meat
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          less than 1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">Andrew Stout from the Kaplan Lab at Tufts University will be giving this term’s talk.
+</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/workshop-4-testing-the-gene-circuit-11-november/" rel="permalink">Workshop 4 - Testing the gene circuit (11 November)
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          2 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">In our final workshop, we arrive at the final stage of our bacterial photography project based on a study by Tabor et al (2009). Based on their protocol, we ...</p>
+  </article>
+</div>
+
+        
+          
+
+
+
+<div class="grid__item">
+  <article class="archive__item" itemscope itemtype="https://schema.org/CreativeWork">
+    
+    <h2 class="archive__item-title no_toc" itemprop="headline">
+      
+        <a href="/workshop-3-plasmid-miniprep-4-november-2018/" rel="permalink">Workshop 3 - Plasmid miniprep (4 November 2018)
+</a>
+      
+    </h2>
+    
+
+  <p class="page__meta">
+    
+
+    
+
+    
+      
+      
+
+      <span class="page__meta-readtime">
+        <i class="far fa-clock" aria-hidden="true"></i>
+        
+          1 minute read
+        
+      </span>
+    
+  </p>
+
+
+    <p class="archive__item-excerpt" itemprop="description">This week we continue with extracting plasmids transformed into bacteria that have grown in a liquid culture, using a commercially available kit.
+</p>
+  </article>
+</div>
+
+        
+      </div>
+    </div>
+  
+  
+</div>
+    </div>
+
+    
+      <div class="search-content">
+        <div class="search-content__inner-wrap"><form class="search-content__form" onkeydown="return event.key != 'Enter';" role="search">
+    <label class="sr-only" for="search">
+      Enter your search term...
+    </label>
+    <input type="search" id="search" class="search-input" tabindex="-1" placeholder="Enter your search term..." />
+  </form>
+  <div id="results" class="results"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        <div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Contact us:</strong></li>
+    
+
+    
+      
+        
+          <li><a href="http://twitter.com/cu_synbiosoc" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter-square" aria-hidden="true"></i> Twitter</a></li>
+        
+      
+        
+          <li><a href="http://facebook.com/cusynbiosoc" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+        
+          <li><a href="mailto:CUSBS-Executive@srcf.net" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-envelope-square" aria-hidden="true"></i> Email</a></li>
+        
+      
+        
+          <li><a href="https://github.com/cu-synbiosoc/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+        
+      
+        
+          <li><a href="https://www.instagram.com/cusynbiosoc/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        
+      
+        
+          <li><a href="https://bit.ly/30b5rFd" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-slack" aria-hidden="true"></i> Slack</a></li>
+        
+      
+        
+          <li><a href="https://www.linkedin.com/company/cusbs/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a></li>
+        
+      
+    
+
+    
+  </ul>
+</div>
+
+<div class="page__footer-copyright">&copy; 2023 Cambridge University Synthetic Biology Society. Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js"></script>
+
+
+
+
+<script src="/assets/js/lunr/lunr.min.js"></script>
+<script src="/assets/js/lunr/lunr-store.js"></script>
+<script src="/assets/js/lunr/lunr-en.js"></script>
+
+
+
+
+
+
+
+  </body>
+</html>

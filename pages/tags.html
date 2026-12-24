@@ -1,0 +1,9 @@
+---
+layout: default
+title: Tags
+permalink: /tags/
+---
+<div class="container page-shell">
+  <header class="page-heading"><h1>Tags</h1></header>
+  {% assign tags = site.tags | sort %}{% for tag in tags %}<section class="tag-section" id="{{ tag[0] | slugify }}"><h2>{{ tag[0] }}</h2><ul class="tag-results">{% for post in tag[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y' }}</time></li>{% endfor %}</ul></section>{% endfor %}
+</div>

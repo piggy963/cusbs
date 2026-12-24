@@ -1,0 +1,43 @@
+title: Cambridge University Synthetic Biology Society
+description: Connecting students to engineer biology
+url: https://cusbs.soc.srcf.net
+baseurl: ""
+lang: en-GB
+timezone: Europe/London
+encoding: utf-8
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: [apos, apos, quot, quot]
+  syntax_highlighter: rouge
+permalink: /:title/
+strict_front_matter: true
+liquid:
+  error_mode: strict
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+exclude:
+  - archives
+  - docs
+  - scripts
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .ruby-version
+  - .gitignore
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+      image: /assets/images/brand/hero-biology.svg
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: report
+feed:
+  path: feed.xml

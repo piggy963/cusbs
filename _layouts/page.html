@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<div class="container page-shell">
+  <header class="page-heading"><h1>{{ page.title | escape }}</h1></header>
+  {% if page.historical %}<aside class="historical-note" aria-label="Historical context"><strong>Historical content</strong><p>These project descriptions are reproduced from the previous website. Dates such as “to present” reflect that original publication; current project status has not been verified.</p></aside>{% endif %}
+  <article class="prose source-content{% if page.url == '/projects/' %} project-content{% endif %}">{{ content }}</article>
+</div>
